@@ -34,3 +34,7 @@
 *.ps
 *.eps
 *.xml
+
+# Carpetas de semestre de UCR (solo locales)
+UCR/semestre_*/
+*.synctex(busy)
