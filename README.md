@@ -1,7 +1,7 @@
 # Resúmenes
 
 El repositorio reúne tres grupos de documentos en LaTeX: los resúmenes de los cursos de la Universidad de
-Costa Rica (UCR), los trabajos propios del autor y una serie de resúmenes de materia en formato de libro
+Costa Rica (UCR), los trabajos propios y una serie de resúmenes de materia en formato de libro
 (matemáticas, computación, economía, finanzas y neurociencia).
 
 Se publican únicamente los PDF compilados, las bibliografías (`.bib`) y los archivos README. Los fuentes
@@ -14,7 +14,7 @@ resumenes/
 ├── UCR/                     Resúmenes de los cursos de la UCR
 │   └── semestre_*/          Material de cada semestre (solo en local, no se publica)
 └── Otros/
-    ├── propios/             Trabajos propios del autor
+    ├── propios/             Trabajos propios
     │   ├── matematicas/     Cálculo fraccionario, integración
     │   └── biblia/          Génesis, Mateo
     ├── matematicas/         ┐
@@ -129,4 +129,4 @@ Los commits siguen [Conventional Commits](https://www.conventionalcommits.org/es
 
 Los resúmenes de materia de `Otros/` (matemáticas, computación, economía, finanzas y neurociencia) se elaboraron con
 Claude (Anthropic), y sus commits lo registran como coautor; cada una de esas carpetas incluye un README que lo
-indica. Los contenidos de `UCR/` y de `Otros/propios/` son del autor.
+indica. Los contenidos de `UCR/` y de `Otros/propios/` son propios.
