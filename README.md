@@ -102,7 +102,7 @@ La columna «Demostraciones» indica si esa segunda etapa ya está hecha.
 |---|---|--:|:-:|
 | [Neurociencia computacional](Otros/neurociencia/neurociencia_computacional/resumen_neurociencia_computacional.pdf) | Izhikevich · Gerstner et al. | 112 | Pendientes |
 
-**En preparación:** computación cuántica, neurociencia general, microeconomía 1 y macroeconomía 1.
+**En preparación:** computación cuántica, neurociencia general, microeconomía 1, macroeconomía 1 y cálculo en varias variables.
 
 ## Funcionamiento
 
