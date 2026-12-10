@@ -57,7 +57,7 @@ La columna «Demostraciones» indica si esa segunda etapa ya está hecha.
 | Materia | Libros | Págs. | Demostraciones |
 |---|---|--:|:-:|
 | [Cálculo](Otros/matematicas/calculo/resumen_calculo.pdf) | Apostol, *Calculus* I y II | 121 | Sí |
-| [Álgebra lineal](Otros/matematicas/algebra_lineal/resumen_algebra_lineal.pdf) | Axler · Hoffman–Kunze | 50 | Pendientes |
+| [Álgebra lineal](Otros/matematicas/algebra_lineal/resumen_algebra_lineal.pdf) | Axler · Hoffman–Kunze | 83 | Sí |
 | [Lógica y teoría de conjuntos](Otros/matematicas/logica_conjuntos/resumen_logica_conjuntos.pdf) | Halmos · Ciesielski · Bilaniuk | 98 | Sí |
 | [Análisis real](Otros/matematicas/analisis_real/resumen_analisis_real.pdf) | Rudin · Bartle–Sherbert | 111 | Sí |
 | [Análisis complejo](Otros/matematicas/analisis_complejo/resumen_analisis_complejo.pdf) | Stein–Shakarchi · Beck et al. | 113 | Sí |
