@@ -66,7 +66,7 @@ La columna «Demostraciones» indica si esa segunda etapa ya está hecha.
 | [Teoría de números](Otros/matematicas/teoria_numeros/resumen_teoria_numeros.pdf) | Apostol · Milne | 130 | Sí |
 | [Ecuaciones diferenciales ordinarias](Otros/matematicas/ecuaciones_diferenciales_ordinarias/resumen_ecuaciones_diferenciales_ordinarias.pdf) | Arnold · Teschl | 124 | Sí |
 | [Geometría euclidiana y proyectiva](Otros/matematicas/geometria_euclidiana_proyectiva/resumen_geometria_euclidiana_proyectiva.pdf) | Baragar · Petrunin | 103 | Sí |
-| [Combinatoria](Otros/matematicas/combinatoria/resumen_combinatoria.pdf) | Wilf · Lovász–Pelikán–Vesztergombi | 46 | Pendientes |
+| [Combinatoria](Otros/matematicas/combinatoria/resumen_combinatoria.pdf) | Wilf · Lovász–Pelikán–Vesztergombi | 78 | Sí |
 | [Teoría de grafos](Otros/matematicas/teoria_grafos/resumen_teoria_grafos.pdf) | Diestel · Sudakov | 64 | Pendientes |
 | [Topología general](Otros/matematicas/topologia_general/resumen_topologia_general.pdf) | Morris · Karia | 83 | Pendientes |
 | [Optimización convexa](Otros/matematicas/optimizacion_convexa/resumen_optimizacion_convexa.pdf) | Boyd–Vandenberghe · Bubeck | 67 | Pendientes |
