@@ -1,10 +1,10 @@
 # Resúmenes
 
-Colección de resúmenes en LaTeX del autor. Contiene tres grupos: los resúmenes de los cursos de la Universidad de
+El repositorio reúne tres grupos de documentos en LaTeX: los resúmenes de los cursos de la Universidad de
 Costa Rica (UCR), los trabajos propios del autor y una serie de resúmenes de materia en formato de libro
 (matemáticas, computación, economía, finanzas y neurociencia).
 
-El repositorio contiene únicamente los PDF compilados, las bibliografías (`.bib`) y los archivos README. Los fuentes
+Se publican únicamente los PDF compilados, las bibliografías (`.bib`) y los archivos README. Los fuentes
 `.tex` y los archivos auxiliares de LaTeX se mantienen en local y están excluidos mediante `.gitignore`.
 
 ## Organización
