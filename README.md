@@ -68,7 +68,7 @@ La columna «Demostraciones» indica si esa segunda etapa ya está hecha.
 | [Geometría euclidiana y proyectiva](Otros/matematicas/geometria_euclidiana_proyectiva/resumen_geometria_euclidiana_proyectiva.pdf) | Baragar · Petrunin | 103 | Sí |
 | [Combinatoria](Otros/matematicas/combinatoria/resumen_combinatoria.pdf) | Wilf · Lovász–Pelikán–Vesztergombi | 78 | Sí |
 | [Teoría de grafos](Otros/matematicas/teoria_grafos/resumen_teoria_grafos.pdf) | Diestel · Sudakov | 131 | Sí |
-| [Topología general](Otros/matematicas/topologia_general/resumen_topologia_general.pdf) | Morris · Karia | 83 | Pendientes |
+| [Topología general](Otros/matematicas/topologia_general/resumen_topologia_general.pdf) | Morris · Karia | 140 | Sí |
 | [Optimización convexa](Otros/matematicas/optimizacion_convexa/resumen_optimizacion_convexa.pdf) | Boyd–Vandenberghe · Bubeck | 67 | Pendientes |
 | [Teoría de la medida](Otros/matematicas/teoria_medida/resumen_teoria_medida.pdf) | Axler · Tao | 72 | Pendientes |
 | [Probabilidad](Otros/matematicas/probabilidad/resumen_probabilidad.pdf) | Billingsley · Athreya–Lahiri | 77 | Pendientes |
