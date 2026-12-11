@@ -69,7 +69,7 @@ La columna «Demostraciones» indica si esa segunda etapa ya está hecha.
 | [Combinatoria](Otros/matematicas/combinatoria/resumen_combinatoria.pdf) | Wilf · Lovász–Pelikán–Vesztergombi | 78 | Sí |
 | [Teoría de grafos](Otros/matematicas/teoria_grafos/resumen_teoria_grafos.pdf) | Diestel · Sudakov | 131 | Sí |
 | [Topología general](Otros/matematicas/topologia_general/resumen_topologia_general.pdf) | Morris · Karia | 140 | Sí |
-| [Optimización convexa](Otros/matematicas/optimizacion_convexa/resumen_optimizacion_convexa.pdf) | Boyd–Vandenberghe · Bubeck | 67 | Pendientes |
+| [Optimización convexa](Otros/matematicas/optimizacion_convexa/resumen_optimizacion_convexa.pdf) | Boyd–Vandenberghe · Bubeck | 109 | Sí |
 | [Teoría de la medida](Otros/matematicas/teoria_medida/resumen_teoria_medida.pdf) | Axler · Tao | 72 | Pendientes |
 | [Probabilidad](Otros/matematicas/probabilidad/resumen_probabilidad.pdf) | Billingsley · Athreya–Lahiri | 77 | Pendientes |
 | [Criptografía matemática](Otros/matematicas/criptografia_matematica/resumen_criptografia_matematica.pdf) | Galbraith · Washington | 90 | Pendientes |
