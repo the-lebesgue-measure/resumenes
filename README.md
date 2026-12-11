@@ -75,7 +75,7 @@ La columna «Demostraciones» indica si esa segunda etapa ya está hecha.
 | [Criptografía matemática](Otros/matematicas/criptografia_matematica/resumen_criptografia_matematica.pdf) | Galbraith · Washington | 155 | Sí |
 | [Análisis funcional](Otros/matematicas/analisis_funcional/resumen_analisis_funcional.pdf) | Stein–Shakarchi · Shalit | 96 | Sí |
 | [Análisis de Fourier](Otros/matematicas/analisis_fourier/resumen_analisis_fourier.pdf) | Stein–Shakarchi · Grafakos | 113 | Sí |
-| [Ecuaciones en derivadas parciales](Otros/matematicas/ecuaciones_derivadas_parciales/resumen_ecuaciones_derivadas_parciales.pdf) | Jost · Borthwick | 61 | Pendientes |
+| [Ecuaciones en derivadas parciales](Otros/matematicas/ecuaciones_derivadas_parciales/resumen_ecuaciones_derivadas_parciales.pdf) | Jost · Borthwick | 104 | Sí |
 | [Topología diferencial](Otros/matematicas/topologia_diferencial/resumen_topologia_diferencial.pdf) | Shastri · Gurrin-Smith–Jeffrey | 50 | Pendientes |
 | [Geometría diferencial](Otros/matematicas/geometria_diferencial/resumen_geometria_diferencial.pdf) | Lovett · Gallier–Quaintance | 84 | Pendientes |
 | [Topología algebraica](Otros/matematicas/topologia_algebraica/resumen_topologia_algebraica.pdf) | Hatcher · Shastri | 73 | Pendientes |
