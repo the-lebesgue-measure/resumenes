@@ -79,7 +79,7 @@ La columna «Demostraciones» indica si esa segunda etapa ya está hecha.
 | [Topología diferencial](Otros/matematicas/topologia_diferencial/resumen_topologia_diferencial.pdf) | Shastri · Gurrin-Smith–Jeffrey | 77 | Sí |
 | [Geometría diferencial](Otros/matematicas/geometria_diferencial/resumen_geometria_diferencial.pdf) | Lovett · Gallier–Quaintance | 122 | Sí |
 | [Topología algebraica](Otros/matematicas/topologia_algebraica/resumen_topologia_algebraica.pdf) | Hatcher · Shastri | 122 | Sí |
-| [Cálculo estocástico](Otros/matematicas/calculo_estocastico/resumen_calculo_estocastico.pdf) | Le Gall · Shreve | 65 | Pendientes |
+| [Cálculo estocástico](Otros/matematicas/calculo_estocastico/resumen_calculo_estocastico.pdf) | Le Gall · Shreve | 103 | Sí |
 | [Mecánica cuántica](Otros/matematicas/mecanica_cuantica/resumen_mecanica_cuantica.pdf) | Hall · Tong | 97 | Pendientes |
 
 ### Computación
