@@ -74,6 +74,7 @@ La columna «Demostraciones» indica si esa segunda etapa ya está hecha.
 | [Probabilidad](Otros/matematicas/probabilidad/resumen_probabilidad.pdf) | Billingsley · Athreya–Lahiri | 125 | Sí |
 | [Estadística matemática](Otros/matematicas/estadistica_matematica/resumen_estadistica_matematica.pdf) | Shao · Lehmann–Casella | 96 | Sí |
 | [Teoría de representaciones](Otros/matematicas/teoria_representaciones/resumen_teoria_representaciones.pdf) | Baker · Taylor | 54 | Sí |
+| [Análisis numérico](Otros/matematicas/analisis_numerico/resumen_analisis_numerico.pdf) | Philip I · Philip II | 70 | Sí |
 | [Criptografía matemática](Otros/matematicas/criptografia_matematica/resumen_criptografia_matematica.pdf) | Galbraith · Washington | 155 | Sí |
 | [Análisis funcional](Otros/matematicas/analisis_funcional/resumen_analisis_funcional.pdf) | Stein–Shakarchi · Shalit | 96 | Sí |
 | [Análisis de Fourier](Otros/matematicas/analisis_fourier/resumen_analisis_fourier.pdf) | Stein–Shakarchi · Grafakos | 113 | Sí |
