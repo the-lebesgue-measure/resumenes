@@ -93,7 +93,7 @@ La columna «Demostraciones» indica si esa segunda etapa ya está hecha.
 
 | Materia | Libros | Págs. | Demostraciones |
 |---|---|--:|:-:|
-| [Teoría de juegos y diseño de mecanismos](Otros/economia/teoria_juegos/resumen_teoria_juegos.pdf) | Karlin–Peres · Nisan et al. | 126 | Pendientes |
+| [Teoría de juegos y diseño de mecanismos](Otros/economia/teoria_juegos/resumen_teoria_juegos.pdf) | Karlin–Peres · Nisan et al. | 183 | Sí |
 | [Finanzas cuantitativas](Otros/finanzas/finanzas_cuantitativas/resumen_finanzas_cuantitativas.pdf) | Hull · Karatzas–Shreve | 158 | Sí |
 
 ### Neurociencia
