@@ -87,6 +87,7 @@ La columna «Demostraciones» indica si esa segunda etapa ya está hecha.
 | [Cálculo estocástico](Otros/matematicas/calculo_estocastico/resumen_calculo_estocastico.pdf) | Le Gall · Shreve · Bourgade | 109 | Sí |
 | [Mecánica cuántica](Otros/matematicas/mecanica_cuantica/resumen_mecanica_cuantica.pdf) | Hall · Tong · Landsman | 172 | Sí |
 | [Teoría de la información](Otros/matematicas/teoria_informacion/resumen_teoria_informacion.pdf) | Polyanskiy–Wu · Gray | 30 | Sí |
+| [Cálculo fraccionario](Otros/matematicas/calculo_fraccionario/resumen_calculo_fraccionario.pdf) | Diethelm · Balachandran | 106 | Sí |
 
 ### Computación
 
