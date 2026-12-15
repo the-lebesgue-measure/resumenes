@@ -107,8 +107,6 @@ La columna «Demostraciones» indica si esa segunda etapa ya está hecha.
 |---|---|--:|:-:|
 | [Neurociencia computacional](Otros/neurociencia/neurociencia_computacional/resumen_neurociencia_computacional.pdf) | Izhikevich · Gerstner et al. | 142 | Sí |
 
-**En preparación:** computación cuántica, neurociencia general, microeconomía 1, macroeconomía 1, cálculo en varias variables, mecánica clásica, relatividad general y mecánica estadística.
-
 ## Funcionamiento
 
 1. **Redacción.** Cada resumen se escribe en LaTeX: un archivo principal `resumen_<materia>.tex` y un archivo por
