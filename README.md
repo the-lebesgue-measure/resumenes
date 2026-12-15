@@ -88,6 +88,7 @@ La columna «Demostraciones» indica si esa segunda etapa ya está hecha.
 | [Mecánica cuántica](Otros/matematicas/mecanica_cuantica/resumen_mecanica_cuantica.pdf) | Hall · Tong · Landsman | 172 | Sí |
 | [Teoría de la información](Otros/matematicas/teoria_informacion/resumen_teoria_informacion.pdf) | Polyanskiy–Wu · Gray | 30 | Sí |
 | [Cálculo fraccionario](Otros/matematicas/calculo_fraccionario/resumen_calculo_fraccionario.pdf) | Diethelm · Balachandran | 106 | Sí |
+| [Geometría algebraica](Otros/matematicas/geometria_algebraica/resumen_geometria_algebraica.pdf) | Clader–Ross · *The Stacks Project* (cap. 26) | 91 | Sí |
 
 ### Computación
 
