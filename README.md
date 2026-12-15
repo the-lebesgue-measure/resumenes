@@ -86,6 +86,7 @@ La columna «Demostraciones» indica si esa segunda etapa ya está hecha.
 | [Topología algebraica](Otros/matematicas/topologia_algebraica/resumen_topologia_algebraica.pdf) | Hatcher · Shastri · Hatcher (*Vector Bundles and K-Theory*) | 127 | Sí |
 | [Cálculo estocástico](Otros/matematicas/calculo_estocastico/resumen_calculo_estocastico.pdf) | Le Gall · Shreve · Bourgade | 109 | Sí |
 | [Mecánica cuántica](Otros/matematicas/mecanica_cuantica/resumen_mecanica_cuantica.pdf) | Hall · Tong · Landsman | 172 | Sí |
+| [Teoría de la información](Otros/matematicas/teoria_informacion/resumen_teoria_informacion.pdf) | Polyanskiy–Wu · Gray | 30 | Sí |
 
 ### Computación
 
