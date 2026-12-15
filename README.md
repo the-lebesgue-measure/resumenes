@@ -56,36 +56,36 @@ La columna «Demostraciones» indica si esa segunda etapa ya está hecha.
 
 | Materia | Libros | Págs. | Demostraciones |
 |---|---|--:|:-:|
-| [Cálculo](Otros/matematicas/calculo/resumen_calculo.pdf) | Apostol, *Calculus* I y II | 121 | Sí |
-| [Álgebra lineal](Otros/matematicas/algebra_lineal/resumen_algebra_lineal.pdf) | Axler · Hoffman–Kunze | 84 | Sí |
-| [Lógica y teoría de conjuntos](Otros/matematicas/logica_conjuntos/resumen_logica_conjuntos.pdf) | Halmos · Ciesielski · Bilaniuk | 98 | Sí |
-| [Análisis real](Otros/matematicas/analisis_real/resumen_analisis_real.pdf) | Rudin · Bartle–Sherbert | 111 | Sí |
-| [Análisis complejo](Otros/matematicas/analisis_complejo/resumen_analisis_complejo.pdf) | Stein–Shakarchi · Beck et al. | 113 | Sí |
-| [Álgebra abstracta](Otros/matematicas/algebra_abstracta/resumen_algebra_abstracta.pdf) | Lovett · Lang | 156 | Sí |
-| [Teoría de categorías](Otros/matematicas/teoria_categorias/resumen_teoria_categorias.pdf) | Riehl · Leinster | 78 | Sí |
-| [Teoría de números](Otros/matematicas/teoria_numeros/resumen_teoria_numeros.pdf) | Apostol · Milne | 130 | Sí |
-| [Ecuaciones diferenciales ordinarias](Otros/matematicas/ecuaciones_diferenciales_ordinarias/resumen_ecuaciones_diferenciales_ordinarias.pdf) | Arnold · Teschl | 124 | Sí |
-| [Geometría euclidiana y proyectiva](Otros/matematicas/geometria_euclidiana_proyectiva/resumen_geometria_euclidiana_proyectiva.pdf) | Baragar · Petrunin | 103 | Sí |
-| [Combinatoria](Otros/matematicas/combinatoria/resumen_combinatoria.pdf) | Wilf · Lovász–Pelikán–Vesztergombi | 78 | Sí |
-| [Teoría de grafos](Otros/matematicas/teoria_grafos/resumen_teoria_grafos.pdf) | Diestel · Sudakov | 131 | Sí |
-| [Topología general](Otros/matematicas/topologia_general/resumen_topologia_general.pdf) | Morris · Karia | 140 | Sí |
-| [Optimización convexa](Otros/matematicas/optimizacion_convexa/resumen_optimizacion_convexa.pdf) | Boyd–Vandenberghe · Bubeck | 109 | Sí |
-| [Teoría de la medida](Otros/matematicas/teoria_medida/resumen_teoria_medida.pdf) | Axler · Tao | 135 | Sí |
-| [Probabilidad](Otros/matematicas/probabilidad/resumen_probabilidad.pdf) | Billingsley · Athreya–Lahiri | 125 | Sí |
-| [Estadística matemática](Otros/matematicas/estadistica_matematica/resumen_estadistica_matematica.pdf) | Shao · Lehmann–Casella | 96 | Sí |
-| [Teoría de representaciones](Otros/matematicas/teoria_representaciones/resumen_teoria_representaciones.pdf) | Baker · Taylor | 54 | Sí |
-| [Análisis numérico](Otros/matematicas/analisis_numerico/resumen_analisis_numerico.pdf) | Philip I · Philip II | 70 | Sí |
-| [Teoría analítica de números](Otros/matematicas/teoria_analitica_numeros/resumen_teoria_analitica_numeros.pdf) | Apostol · Kedlaya | 90 | Sí |
-| [Variedades y geometría riemanniana](Otros/matematicas/variedades_geometria_riemanniana/resumen_variedades_geometria_riemanniana.pdf) | Burns–Gidea · Gudmundsson | 106 | Sí |
-| [Criptografía matemática](Otros/matematicas/criptografia_matematica/resumen_criptografia_matematica.pdf) | Galbraith · Washington | 155 | Sí |
-| [Análisis funcional](Otros/matematicas/analisis_funcional/resumen_analisis_funcional.pdf) | Stein–Shakarchi · Shalit | 96 | Sí |
-| [Análisis de Fourier](Otros/matematicas/analisis_fourier/resumen_analisis_fourier.pdf) | Stein–Shakarchi · Grafakos | 113 | Sí |
-| [Ecuaciones en derivadas parciales](Otros/matematicas/ecuaciones_derivadas_parciales/resumen_ecuaciones_derivadas_parciales.pdf) | Jost · Borthwick | 104 | Sí |
-| [Topología diferencial](Otros/matematicas/topologia_diferencial/resumen_topologia_diferencial.pdf) | Shastri · Gurrin-Smith–Jeffrey | 77 | Sí |
-| [Geometría diferencial](Otros/matematicas/geometria_diferencial/resumen_geometria_diferencial.pdf) | Lovett · Gallier–Quaintance | 122 | Sí |
-| [Topología algebraica](Otros/matematicas/topologia_algebraica/resumen_topologia_algebraica.pdf) | Hatcher · Shastri | 122 | Sí |
-| [Cálculo estocástico](Otros/matematicas/calculo_estocastico/resumen_calculo_estocastico.pdf) | Le Gall · Shreve | 103 | Sí |
-| [Mecánica cuántica](Otros/matematicas/mecanica_cuantica/resumen_mecanica_cuantica.pdf) | Hall · Tong | 167 | Sí |
+| [Cálculo](Otros/matematicas/calculo/resumen_calculo.pdf) | Apostol, *Calculus* I y II · Faris | 128 | Sí |
+| [Álgebra lineal](Otros/matematicas/algebra_lineal/resumen_algebra_lineal.pdf) | Axler · Hoffman–Kunze · Horn–Johnson | 89 | Sí |
+| [Lógica y teoría de conjuntos](Otros/matematicas/logica_conjuntos/resumen_logica_conjuntos.pdf) | Halmos · Ciesielski · Bilaniuk · Bartoszyński–Judah | 103 | Sí |
+| [Análisis real](Otros/matematicas/analisis_real/resumen_analisis_real.pdf) | Rudin · Bartle–Sherbert · Kharazishvili | 117 | Sí |
+| [Análisis complejo](Otros/matematicas/analisis_complejo/resumen_analisis_complejo.pdf) | Stein–Shakarchi · Beck et al. · McMullen | 117 | Sí |
+| [Álgebra abstracta](Otros/matematicas/algebra_abstracta/resumen_algebra_abstracta.pdf) | Lovett · Lang · Ford | 160 | Sí |
+| [Teoría de categorías](Otros/matematicas/teoria_categorias/resumen_teoria_categorias.pdf) | Riehl · Leinster · Loregian | 82 | Sí |
+| [Teoría de números](Otros/matematicas/teoria_numeros/resumen_teoria_numeros.pdf) | Apostol · Milne · Szamuely | 135 | Sí |
+| [Ecuaciones diferenciales ordinarias](Otros/matematicas/ecuaciones_diferenciales_ordinarias/resumen_ecuaciones_diferenciales_ordinarias.pdf) | Arnold · Teschl · Kuehn | 131 | Sí |
+| [Geometría euclidiana y proyectiva](Otros/matematicas/geometria_euclidiana_proyectiva/resumen_geometria_euclidiana_proyectiva.pdf) | Baragar · Petrunin · Goldman | 110 | Sí |
+| [Combinatoria](Otros/matematicas/combinatoria/resumen_combinatoria.pdf) | Wilf · Lovász–Pelikán–Vesztergombi · Pikhurko | 83 | Sí |
+| [Teoría de grafos](Otros/matematicas/teoria_grafos/resumen_teoria_grafos.pdf) | Diestel · Sudakov · Nachmias | 138 | Sí |
+| [Topología general](Otros/matematicas/topologia_general/resumen_topologia_general.pdf) | Morris · Karia · Friedl | 145 | Sí |
+| [Optimización convexa](Otros/matematicas/optimizacion_convexa/resumen_optimizacion_convexa.pdf) | Boyd–Vandenberghe · Bubeck · Güler | 114 | Sí |
+| [Teoría de la medida](Otros/matematicas/teoria_medida/resumen_teoria_medida.pdf) | Axler · Tao · Stein–Shakarchi | 140 | Sí |
+| [Probabilidad](Otros/matematicas/probabilidad/resumen_probabilidad.pdf) | Billingsley · Athreya–Lahiri · Kallenberg | 131 | Sí |
+| [Estadística matemática](Otros/matematicas/estadistica_matematica/resumen_estadistica_matematica.pdf) | Shao · Lehmann–Casella · Polyanskiy–Wu | 102 | Sí |
+| [Teoría de representaciones](Otros/matematicas/teoria_representaciones/resumen_teoria_representaciones.pdf) | Baker · Taylor · Petrov | 59 | Sí |
+| [Análisis numérico](Otros/matematicas/analisis_numerico/resumen_analisis_numerico.pdf) | Philip I · Philip II · Süli | 75 | Sí |
+| [Teoría analítica de números](Otros/matematicas/teoria_analitica_numeros/resumen_teoria_analitica_numeros.pdf) | Apostol · Kedlaya · Tao | 94 | Sí |
+| [Variedades y geometría riemanniana](Otros/matematicas/variedades_geometria_riemanniana/resumen_variedades_geometria_riemanniana.pdf) | Burns–Gidea · Gudmundsson · Albin | 111 | Sí |
+| [Criptografía matemática](Otros/matematicas/criptografia_matematica/resumen_criptografia_matematica.pdf) | Galbraith · Washington · Pass–shelat | 161 | Sí |
+| [Análisis funcional](Otros/matematicas/analisis_funcional/resumen_analisis_funcional.pdf) | Stein–Shakarchi · Shalit · Roe | 102 | Sí |
+| [Análisis de Fourier](Otros/matematicas/analisis_fourier/resumen_analisis_fourier.pdf) | Stein–Shakarchi · Grafakos · Taylor | 118 | Sí |
+| [Ecuaciones en derivadas parciales](Otros/matematicas/ecuaciones_derivadas_parciales/resumen_ecuaciones_derivadas_parciales.pdf) | Jost · Borthwick · Velichkov | 109 | Sí |
+| [Topología diferencial](Otros/matematicas/topologia_diferencial/resumen_topologia_diferencial.pdf) | Shastri · Gurrin-Smith–Jeffrey · Cohen | 81 | Sí |
+| [Geometría diferencial](Otros/matematicas/geometria_diferencial/resumen_geometria_diferencial.pdf) | Lovett · Gallier–Quaintance I y II | 126 | Sí |
+| [Topología algebraica](Otros/matematicas/topologia_algebraica/resumen_topologia_algebraica.pdf) | Hatcher · Shastri · Hatcher (*Vector Bundles and K-Theory*) | 127 | Sí |
+| [Cálculo estocástico](Otros/matematicas/calculo_estocastico/resumen_calculo_estocastico.pdf) | Le Gall · Shreve · Bourgade | 109 | Sí |
+| [Mecánica cuántica](Otros/matematicas/mecanica_cuantica/resumen_mecanica_cuantica.pdf) | Hall · Tong · Landsman | 172 | Sí |
 
 ### Computación
 
