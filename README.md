@@ -112,6 +112,7 @@ La columna «Demostraciones» indica si esa segunda etapa ya está hecha.
 | Materia | Libros | Págs. | Demostraciones |
 |---|---|--:|:-:|
 | [Relatividad general](Otros/fisica/relatividad_general/resumen_relatividad_general.pdf) | Reall · Carroll | 32 | Sí |
+| [Mecánica clásica](Otros/fisica/mecanica_clasica/resumen_mecanica_clasica.pdf) | Seri · Tong | 26 | Sí |
 
 ## Funcionamiento
 
