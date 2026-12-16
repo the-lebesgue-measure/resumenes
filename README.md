@@ -105,6 +105,7 @@ Ordenadas de menor a mayor dificultad.
 | [Computación e información cuántica](Otros/computacion/computacion_cuantica/resumen_computacion_cuantica.pdf) | de Wolf · Preskill · Watrous | 128 | Sí |
 | [Criptografía](Otros/computacion/criptografia/resumen_criptografia.pdf) | Boneh–Shoup · Goldwasser–Bellare | 142 | Sí |
 | [Inteligencia artificial](Otros/computacion/inteligencia_artificial/resumen_inteligencia_artificial.pdf) | Prince · Zhang et al. · Aggarwal · Murphy | 250 | Sí |
+| [Estructuras de la inteligencia artificial](Otros/computacion/estructuras_ia/resumen_estructuras_ia.pdf) | Prince · Bronstein et al. · Zhang et al. · Murphy · Sutton–Barto · Bertsekas · Jurafsky–Martin · Zong et al. · Chen–Takamura · Bach | 54 | Sí |
 
 ### Economía y finanzas
 
