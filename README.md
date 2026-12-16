@@ -96,6 +96,7 @@ Ordenadas de menor a mayor dificultad.
 
 | Materia | Libros | Págs. | Demostraciones |
 |---|---|--:|:-:|
+| [Algoritmos y estructuras de datos](Otros/computacion/algoritmos_estructuras_datos/resumen_algoritmos_estructuras_datos.pdf) | Erickson · Wirth | 73 | Sí |
 | [C++ I: el lenguaje](Otros/computacion/cpp/cpp_lenguaje/resumen_cpp_lenguaje.pdf) | Eijkhout · Duffy | 35 | Sí |
 | [C++ II: la biblioteca estándar](Otros/computacion/cpp/cpp_biblioteca/resumen_cpp_biblioteca.pdf) | Eijkhout · Duffy | 24 | Sí |
 | [C++ III: programación genérica y diseño](Otros/computacion/cpp/cpp_diseno/resumen_cpp_diseno.pdf) | Stepanov–McJones · Alexandrescu · Gamma et al. · Joshi · Duffy | 30 | Sí |
