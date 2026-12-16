@@ -1,0 +1,9 @@
+{
+ "slug": "macroeconomia_1",
+ "dir": "C:/Users/antho/Documents/propio/documentos/resumenes/Otros/economia/macroeconomia_1",
+ "titulo": "Macroeconomía 1",
+ "portada": "Resumen combinado de Mankiw, \\emph{Macroeconomía} (8.ª ed.)\\\\\n\t\t\ty Mankiw, \\emph{Principios de economía} (6.ª ed.)",
+ "macros": "\\newcommand{\\PMK}{\\mathit{PMK}}\n\\newcommand{\\PML}{\\mathit{PML}}\n\\newcommand{\\PMC}{\\mathit{PMC}}\n\\newcommand{\\XN}{\\mathit{XN}}\n\\newcommand{\\FC}{\\mathit{FC}}\n\\newcommand{\\NCO}{\\mathit{NCO}}\n\\newcommand{\\Yn}{\\bar{Y}}\n\\newcommand{\\E}{\\mathrm{E}}\n",
+ "capitulos": ["01_introduccion", "02_datos", "03_renta_nacional", "04_sistema_monetario", "05_inflacion", "06_economia_abierta", "07_paro", "08_solow_capital_poblacion", "09_progreso_tecnico_crecimiento", "10_fluctuaciones", "11_islm_construccion", "12_islm_aplicacion", "13_mundell_fleming", "14_oferta_agregada_phillips", "15_oa_da_dinamico", "16_politica_estabilizacion", "17_deuda_publica", "18_consumo", "19_inversion", "20_sistema_financiero"],
+ "bib": "@book{mankiw2014macroeconomia,\n  author    = {Mankiw, N. Gregory},\n  title     = {Macroeconomía},\n  edition   = {8},\n  translator = {Rabasco, M. Esther},\n  publisher = {Antoni Bosch},\n  address   = {Barcelona},\n  year      = {2014}\n}\n\n@book{mankiw2012principios,\n  author    = {Mankiw, N. Gregory},\n  title     = {Principios de economía},\n  edition   = {6},\n  translator = {Meza y Staines, Ma. Guadalupe and Carril Villarreal, Ma. del Pilar},\n  publisher = {Cengage Learning},\n  address   = {México, D.F.},\n  year      = {2012}\n}\n"
+}
