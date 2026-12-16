@@ -73,7 +73,7 @@ Ordenadas de menor a mayor dificultad.
 | [Cálculo fraccionario](Otros/matematicas/calculo_fraccionario/resumen_calculo_fraccionario.pdf) | Diethelm · Balachandran | 106 | Sí |
 | [Lógica y teoría de conjuntos](Otros/matematicas/logica_conjuntos/resumen_logica_conjuntos.pdf) | Halmos · Ciesielski · Bilaniuk · Bartoszyński–Judah | 103 | Sí |
 | [Criptografía matemática](Otros/matematicas/criptografia_matematica/resumen_criptografia_matematica.pdf) | Galbraith · Washington · Pass–shelat | 161 | Sí |
-| [Estadística matemática](Otros/matematicas/estadistica_matematica/resumen_estadistica_matematica.pdf) | Shao · Lehmann–Casella · Polyanskiy–Wu | 102 | Sí |
+| [Estadística matemática](Otros/matematicas/estadistica_matematica/resumen_estadistica_matematica.pdf) | Shao · Lehmann–Casella · Polyanskiy–Wu · Gelman et al. · Wakefield · Brockwell–Davis · Cryer–Chan · Härdle–Simar · Vershynin · Hernán–Robins · Shi–Choi · Zhou · Murray–Rice · Panaretos–Zemel · Dwork–Roth | 193 | Sí |
 | [Teoría de la información](Otros/matematicas/teoria_informacion/resumen_teoria_informacion.pdf) | Polyanskiy–Wu · Gray | 30 | Sí |
 | [Teoría de la medida](Otros/matematicas/teoria_medida/resumen_teoria_medida.pdf) | Axler · Tao · Stein–Shakarchi | 140 | Sí |
 | [Topología diferencial](Otros/matematicas/topologia_diferencial/resumen_topologia_diferencial.pdf) | Shastri · Gurrin-Smith–Jeffrey · Cohen | 81 | Sí |
@@ -110,6 +110,7 @@ Ordenadas de menor a mayor dificultad.
 |---|---|--:|:-:|
 | [Microeconomía](Otros/economia/microeconomia/resumen_microeconomia.pdf) | Rubinstein · Ok · Varian · Pindyck–Rubinfeld | 37 | Sí |
 | [Macroeconomía](Otros/economia/macroeconomia/resumen_macroeconomia.pdf) | Mankiw · Ok · Cochrane · Hasanov et al. | 29 | Sí |
+| [Macroeconomía 1](Otros/economia/macroeconomia_1/resumen_macroeconomia_1.pdf) | Mankiw · Mankiw | 83 | Pendientes |
 | [Teoría de juegos y diseño de mecanismos](Otros/economia/teoria_juegos/resumen_teoria_juegos.pdf) | Karlin–Peres · Nisan et al. | 183 | Sí |
 | [Finanzas cuantitativas](Otros/finanzas/finanzas_cuantitativas/resumen_finanzas_cuantitativas.pdf) | Hull · Karatzas–Shreve | 158 | Sí |
 
