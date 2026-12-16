@@ -120,6 +120,7 @@ Ordenadas de menor a mayor dificultad.
 
 | Materia | Libros | Págs. | Demostraciones |
 |---|---|--:|:-:|
+| [Neurociencia general](Otros/neurociencia/neurociencia_general/resumen_neurociencia_general.pdf) | Henley · Hedges · Brain Facts | 102 | No |
 | [Neurociencia computacional](Otros/neurociencia/neurociencia_computacional/resumen_neurociencia_computacional.pdf) | Izhikevich · Gerstner et al. | 142 | Sí |
 
 ### Física
