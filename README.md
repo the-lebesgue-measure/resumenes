@@ -100,6 +100,7 @@ Ordenadas de menor a mayor dificultad.
 | [C++ II: la biblioteca estándar](Otros/computacion/cpp/cpp_biblioteca/resumen_cpp_biblioteca.pdf) | Eijkhout · Duffy | 24 | Sí |
 | [C++ III: programación genérica y diseño](Otros/computacion/cpp/cpp_diseno/resumen_cpp_diseno.pdf) | Stepanov–McJones · Alexandrescu · Gamma et al. · Joshi · Duffy | 30 | Sí |
 | [C++ IV: rendimiento, numérica y paralelismo](Otros/computacion/cpp/cpp_rendimiento/resumen_cpp_rendimiento.pdf) | Eijkhout · Fog · Duffy | 29 | Sí |
+| [Computación e información cuántica](Otros/computacion/computacion_cuantica/resumen_computacion_cuantica.pdf) | de Wolf · Preskill · Watrous | 128 | Sí |
 | [Criptografía](Otros/computacion/criptografia/resumen_criptografia.pdf) | Boneh–Shoup · Goldwasser–Bellare | 142 | Sí |
 | [Inteligencia artificial](Otros/computacion/inteligencia_artificial/resumen_inteligencia_artificial.pdf) | Prince · Zhang et al. · Aggarwal · Murphy | 250 | Sí |
 
