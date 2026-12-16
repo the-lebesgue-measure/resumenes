@@ -101,7 +101,7 @@ Ordenadas de menor a mayor dificultad.
 | [C++ III: programación genérica y diseño](Otros/computacion/cpp/cpp_diseno/resumen_cpp_diseno.pdf) | Stepanov–McJones · Alexandrescu · Gamma et al. · Joshi · Duffy | 30 | Sí |
 | [C++ IV: rendimiento, numérica y paralelismo](Otros/computacion/cpp/cpp_rendimiento/resumen_cpp_rendimiento.pdf) | Eijkhout · Fog · Duffy | 29 | Sí |
 | [Criptografía](Otros/computacion/criptografia/resumen_criptografia.pdf) | Boneh–Shoup · Goldwasser–Bellare | 142 | Sí |
-| [Inteligencia artificial](Otros/computacion/inteligencia_artificial/resumen_inteligencia_artificial.pdf) | Prince · Zhang et al. · Aggarwal · Murphy | 244 | Sí |
+| [Inteligencia artificial](Otros/computacion/inteligencia_artificial/resumen_inteligencia_artificial.pdf) | Prince · Zhang et al. · Aggarwal · Murphy | 250 | Sí |
 
 ### Economía y finanzas
 
