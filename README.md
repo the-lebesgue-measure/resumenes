@@ -78,6 +78,7 @@ Ordenadas de menor a mayor dificultad.
 | [Teoría de la medida](Otros/matematicas/teoria_medida/resumen_teoria_medida.pdf) | Axler · Tao · Stein–Shakarchi | 140 | Sí |
 | [Topología diferencial](Otros/matematicas/topologia_diferencial/resumen_topologia_diferencial.pdf) | Shastri · Gurrin-Smith–Jeffrey · Cohen | 81 | Sí |
 | [Probabilidad](Otros/matematicas/probabilidad/resumen_probabilidad.pdf) | Billingsley · Athreya–Lahiri · Kallenberg | 131 | Sí |
+| [Procesos estocásticos](Otros/matematicas/procesos_estocasticos/resumen_procesos_estocasticos.pdf) | Privault · Liao · Beichelt–Fatti · Higham · Särkkä–Svensson · Nachmias · Del Moral–Penev · Korosteleva · Micheas | 101 | Sí |
 | [Sistemas dinámicos y teoría ergódica](Otros/matematicas/sistemas_dinamicos_teoria_ergodica/resumen_sistemas_dinamicos_teoria_ergodica.pdf) | Kuehn · Dajani–Kalle · Calegari | 117 | Sí |
 | [Teoría de representaciones](Otros/matematicas/teoria_representaciones/resumen_teoria_representaciones.pdf) | Baker · Taylor · Petrov | 59 | Sí |
 | [Análisis de Fourier](Otros/matematicas/analisis_fourier/resumen_analisis_fourier.pdf) | Stein–Shakarchi · Grafakos · Taylor | 118 | Sí |
