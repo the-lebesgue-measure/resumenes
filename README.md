@@ -98,8 +98,8 @@ Ordenadas de menor a mayor dificultad.
 | Materia | Libros | Págs. | Demostraciones |
 |---|---|--:|:-:|
 | [Algoritmos y estructuras de datos](Otros/computacion/algoritmos_estructuras_datos/resumen_algoritmos_estructuras_datos.pdf) | Erickson · Wirth | 73 | Sí |
-| [C++ I: el lenguaje](Otros/computacion/cpp/cpp_lenguaje/resumen_cpp_lenguaje.pdf) | Eijkhout · Duffy | 35 | Sí |
-| [C++ II: la biblioteca estándar](Otros/computacion/cpp/cpp_biblioteca/resumen_cpp_biblioteca.pdf) | Eijkhout · Duffy | 24 | Sí |
+| [C++ I: el lenguaje](Otros/computacion/cpp/cpp_lenguaje/resumen_cpp_lenguaje.pdf) | Eijkhout · Duffy · Stephens et al. | 40 | Sí |
+| [C++ II: la biblioteca estándar](Otros/computacion/cpp/cpp_biblioteca/resumen_cpp_biblioteca.pdf) | Eijkhout · Duffy · Stephens et al. | 28 | Sí |
 | [C++ III: programación genérica y diseño](Otros/computacion/cpp/cpp_diseno/resumen_cpp_diseno.pdf) | Stepanov–McJones · Alexandrescu · Gamma et al. · Joshi · Duffy | 30 | Sí |
 | [C++ IV: rendimiento, numérica y paralelismo](Otros/computacion/cpp/cpp_rendimiento/resumen_cpp_rendimiento.pdf) | Eijkhout · Fog · Duffy | 29 | Sí |
 | [Computación e información cuántica](Otros/computacion/computacion_cuantica/resumen_computacion_cuantica.pdf) | de Wolf · Preskill · Watrous | 128 | Sí |
