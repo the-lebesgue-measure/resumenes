@@ -130,7 +130,7 @@ Ordenadas de menor a mayor dificultad.
 | [Relatividad general](Otros/fisica/relatividad_general/resumen_relatividad_general.pdf) | Reall · Carroll · Gourgoulhon | 39 | Sí |
 | [Mecánica clásica](Otros/fisica/mecanica_clasica/resumen_mecanica_clasica.pdf) | Seri · Tong · Wunsch | 30 | Sí |
 | [Mecánica cuántica](Otros/matematicas/mecanica_cuantica/resumen_mecanica_cuantica.pdf) | Hall · Tong · Landsman | 172 | Sí |
-| [Teoría cuántica de campos](Otros/fisica/teoria_cuantica_campos/resumen_teoria_cuantica_campos.pdf) | Tong · van Baal | 27 | Sí |
+| [Teoría cuántica de campos](Otros/fisica/teoria_cuantica_campos/resumen_teoria_cuantica_campos.pdf) | Tong · van Baal · Aitchison–Hey | 31 | Sí |
 
 ## Funcionamiento
 
