@@ -103,7 +103,7 @@ Ordenadas de menor a mayor dificultad.
 | [C++ III: programación genérica y diseño](Otros/computacion/cpp/cpp_diseno/resumen_cpp_diseno.pdf) | Stepanov–McJones · Alexandrescu · Gamma et al. · Joshi · Duffy | 30 | Sí |
 | [C++ IV: rendimiento, numérica y paralelismo](Otros/computacion/cpp/cpp_rendimiento/resumen_cpp_rendimiento.pdf) | Eijkhout · Fog · Duffy | 29 | Sí |
 | [Computación e información cuántica](Otros/computacion/computacion_cuantica/resumen_computacion_cuantica.pdf) | de Wolf · Preskill · Watrous | 128 | Sí |
-| [Criptografía](Otros/computacion/criptografia/resumen_criptografia.pdf) | Boneh–Shoup · Goldwasser–Bellare | 142 | Sí |
+| [Criptografía](Otros/computacion/criptografia/resumen_criptografia.pdf) | Boneh–Shoup · Goldwasser–Bellare · Barak | 149 | Sí |
 | [Inteligencia artificial](Otros/computacion/inteligencia_artificial/resumen_inteligencia_artificial.pdf) | Prince · Zhang et al. · Aggarwal · Murphy | 249 | Sí |
 | [Estructuras de la inteligencia artificial](Otros/computacion/estructuras_ia/resumen_estructuras_ia.pdf) | Prince · Bronstein et al. · Zhang et al. · Murphy · Roberts–Yaida · Sutton–Barto · Bertsekas · Jurafsky–Martin · Zong et al. · Chen–Takamura · Schulz–Bauckhage · Bach | 54 | Sí |
 
