@@ -28,9 +28,9 @@ resumenes/
 
 | Archivo | Contenido | Elaboración |
 |---|---|---|
-| [resumen_CA0203.pdf](UCR/resumen_CA0203.pdf) | Curso CA0203 | Propio |
-| [resumen_CA0305.pdf](UCR/resumen_CA0305.pdf) | Curso CA0305 | Propio |
-| [resumen_CA0721_CA0821_CA0303.pdf](UCR/resumen_CA0721_CA0821_CA0303.pdf) | Cursos CA0721, CA0821 y CA0303 | Propio |
+| [resumen_CA0203.pdf](UCR/resumen_CA0203.pdf) | Curso CA0203: Teoría del interés | Propio |
+| [resumen_CA0305.pdf](UCR/resumen_CA0305.pdf) | Curso CA0305: Contingencias de vida | Propio |
+| [resumen_CA0721_CA0821_CA0303.pdf](UCR/resumen_CA0721_CA0821_CA0303.pdf) | Cursos CA0721, CA0821 y CA0303: Probabilidad, Procesos estocásticos y Estadística actuarial I | Propio |
 | [resumen_CA0308.pdf](UCR/resumen_CA0308.pdf) | Curso CA0308: Valoración de instrumentos financieros I | Propio |
 | [resumen_CA0411.pdf](UCR/resumen_CA0411.pdf) | Curso CA0411: Análisis de datos I | **Hecho con IA (Claude)** |
 | [resumen_CA0413_CA0416.pdf](UCR/resumen_CA0413_CA0416.pdf) | Cursos CA0413 y CA0416: Seguros de no vida I y II | **Hecho con IA (Claude)** |
