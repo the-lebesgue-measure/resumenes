@@ -69,7 +69,7 @@ Ordenadas de menor a mayor dificultad.
 
 | Materia | Libros | Págs. | Demostraciones |
 |---|---|--:|:-:|
-| [Cálculo](Otros/matematicas/calculo/resumen_calculo.pdf) | Apostol, *Calculus* I y II · Faris | 128 | Sí |
+| [Cálculo](Otros/matematicas/calculo/resumen_calculo.pdf) | Apostol, *Calculus* I y II · Faris | 131 | Sí |
 | [Álgebra lineal](Otros/matematicas/algebra_lineal/resumen_algebra_lineal.pdf) | Axler · Hoffman–Kunze · Horn–Johnson | 90 | Sí |
 | [Análisis real](Otros/matematicas/analisis_real/resumen_analisis_real.pdf) | Rudin · Bartle–Sherbert · Kharazishvili | 120 | Sí |
 | [Combinatoria](Otros/matematicas/combinatoria/resumen_combinatoria.pdf) | Wilf · Lovász–Pelikán–Vesztergombi · Pikhurko | 88 | Sí |
