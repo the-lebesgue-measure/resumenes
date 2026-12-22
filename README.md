@@ -79,7 +79,7 @@ Ordenadas de menor a mayor dificultad.
 | [Ecuaciones diferenciales ordinarias](Otros/matematicas/ecuaciones_diferenciales_ordinarias/resumen_ecuaciones_diferenciales_ordinarias.pdf) | Arnold · Teschl · Kuehn | 131 | Sí |
 | [Teoría de grafos](Otros/matematicas/teoria_grafos/resumen_teoria_grafos.pdf) | Diestel · Sudakov · Nachmias | 138 | Sí |
 | [Optimización convexa](Otros/matematicas/optimizacion_convexa/resumen_optimizacion_convexa.pdf) | Boyd–Vandenberghe · Bubeck · Güler | 114 | Sí |
-| [Análisis complejo](Otros/matematicas/analisis_complejo/resumen_analisis_complejo.pdf) | Stein–Shakarchi · Beck et al. · McMullen | 117 | Sí |
+| [Análisis complejo](Otros/matematicas/analisis_complejo/resumen_analisis_complejo.pdf) | Stein–Shakarchi · Beck et al. · McMullen | 118 | Sí |
 | [Álgebra abstracta](Otros/matematicas/algebra_abstracta/resumen_algebra_abstracta.pdf) | Lovett · Lang · Ford | 160 | Sí |
 | [Cálculo fraccionario](Otros/matematicas/calculo_fraccionario/resumen_calculo_fraccionario.pdf) | Diethelm · Balachandran | 106 | Sí |
 | [Lógica y teoría de conjuntos](Otros/matematicas/logica_conjuntos/resumen_logica_conjuntos.pdf) | Halmos · Ciesielski · Bilaniuk · Bartoszyński–Judah | 103 | Sí |
