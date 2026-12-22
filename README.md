@@ -74,6 +74,7 @@ Ordenadas de menor a mayor dificultad.
 | [Lógica y teoría de conjuntos](Otros/matematicas/logica_conjuntos/resumen_logica_conjuntos.pdf) | Halmos · Ciesielski · Bilaniuk · Bartoszyński–Judah | 103 | Sí |
 | [Criptografía matemática](Otros/matematicas/criptografia_matematica/resumen_criptografia_matematica.pdf) | Galbraith · Washington · Pass–shelat | 161 | Sí |
 | [Estadística matemática](Otros/matematicas/estadistica_matematica/resumen_estadistica_matematica.pdf) | Shao · Lehmann–Casella · Polyanskiy–Wu · Gelman et al. · Wakefield · Brockwell–Davis · Cryer–Chan · Härdle–Simar · Vershynin · Hernán–Robins · Shi–Choi · Zhou · Murray–Rice · Panaretos–Zemel · Dwork–Roth | 193 | Sí |
+| [Series de tiempo](Otros/matematicas/series_tiempo/resumen_series_tiempo.pdf) | Brockwell–Davis · Subba Rao · Hyndman–Athanasopoulos · Särkkä–Svensson · Gelman et al. · Petris | 90 | Sí |
 | [Teoría de la información](Otros/matematicas/teoria_informacion/resumen_teoria_informacion.pdf) | Polyanskiy–Wu · Gray · Guruswami–Rudra–Sudan | 38 | Sí |
 | [Teoría de la medida](Otros/matematicas/teoria_medida/resumen_teoria_medida.pdf) | Axler · Tao · Stein–Shakarchi | 140 | Sí |
 | [Topología diferencial](Otros/matematicas/topologia_diferencial/resumen_topologia_diferencial.pdf) | Shastri · Gurrin-Smith–Jeffrey · Cohen | 81 | Sí |
@@ -115,6 +116,7 @@ Ordenadas de menor a mayor dificultad.
 | [Macroeconomía](Otros/economia/macroeconomia/resumen_macroeconomia.pdf) | Mankiw (*Macroeconomía* y *Principios*) · Ok · Cochrane · Hasanov et al. · Bertsekas · Liberzon | 138 | Sí |
 | [Teoría de juegos y diseño de mecanismos](Otros/economia/teoria_juegos/resumen_teoria_juegos.pdf) | Karlin–Peres · Nisan et al. · Robinson–Goforth | 186 | Sí |
 | [Finanzas cuantitativas](Otros/finanzas/finanzas_cuantitativas/resumen_finanzas_cuantitativas.pdf) | Hull · Karatzas–Shreve · Di Nunno–Øksendal | 162 | Sí |
+| [Seguros de no vida](Otros/finanzas/seguros_no_vida/resumen_seguros_no_vida.pdf) | Frees (ed.) · Käärik · Wüthrich–Merz · Mack · Pärna · Martin-Löf–Sköllermo · Werner–Modlin · Friedland · Ruppert–Matteson · Rubinstein · Varian · NIIF 17 · SUGESE | 100 | Sí |
 
 ### Neurociencia
 
