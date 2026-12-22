@@ -138,7 +138,7 @@ Ordenadas de menor a mayor dificultad.
 
 | Materia | Libros | Págs. | Demostraciones |
 |---|---|--:|:-:|
-| [Relatividad general](Otros/fisica/relatividad_general/resumen_relatividad_general.pdf) | Reall · Carroll · Gourgoulhon | 59 | Sí |
+| [Relatividad general](Otros/fisica/relatividad_general/resumen_relatividad_general.pdf) | Reall · Carroll · Gourgoulhon · Choquet-Bruhat | 66 | Sí |
 | [Mecánica clásica](Otros/fisica/mecanica_clasica/resumen_mecanica_clasica.pdf) | Seri · Tong · Wunsch · Usher | 46 | Sí |
 | [Mecánica cuántica](Otros/matematicas/mecanica_cuantica/resumen_mecanica_cuantica.pdf) | Hall · Tong · Landsman | 172 | Sí |
 | [Teoría cuántica de campos](Otros/fisica/teoria_cuantica_campos/resumen_teoria_cuantica_campos.pdf) | Tong · van Baal · Aitchison–Hey | 51 | Sí |
