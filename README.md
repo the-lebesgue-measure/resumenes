@@ -91,7 +91,7 @@ Ordenadas de menor a mayor dificultad.
 | [Probabilidad](Otros/matematicas/probabilidad/resumen_probabilidad.pdf) | Billingsley · Athreya–Lahiri · Kallenberg | 131 | Sí |
 | [Procesos estocásticos](Otros/matematicas/procesos_estocasticos/resumen_procesos_estocasticos.pdf) | Privault · Liao · Beichelt–Fatti · Higham · Särkkä–Svensson · Nachmias · Del Moral–Penev · Korosteleva · Micheas | 100 | Sí |
 | [Sistemas dinámicos y teoría ergódica](Otros/matematicas/sistemas_dinamicos_teoria_ergodica/resumen_sistemas_dinamicos_teoria_ergodica.pdf) | Kuehn · Dajani–Kalle · Calegari | 117 | Sí |
-| [Teoría de representaciones](Otros/matematicas/teoria_representaciones/resumen_teoria_representaciones.pdf) | Baker · Taylor · Petrov | 59 | Sí |
+| [Teoría de representaciones](Otros/matematicas/teoria_representaciones/resumen_teoria_representaciones.pdf) | Baker · Taylor · Petrov | 62 | Sí |
 | [Análisis de Fourier](Otros/matematicas/analisis_fourier/resumen_analisis_fourier.pdf) | Stein–Shakarchi · Grafakos · Taylor | 118 | Sí |
 | [Variedades y geometría riemanniana](Otros/matematicas/variedades_geometria_riemanniana/resumen_variedades_geometria_riemanniana.pdf) | Burns–Gidea · Gudmundsson · Albin | 111 | Sí |
 | [Geometría diferencial](Otros/matematicas/geometria_diferencial/resumen_geometria_diferencial.pdf) | Lovett · Gallier–Quaintance I y II | 126 | Sí |
