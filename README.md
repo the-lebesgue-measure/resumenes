@@ -131,8 +131,11 @@ Ordenadas de menor a mayor dificultad.
 
 | Materia | Libros | Págs. | Demostraciones |
 |---|---|--:|:-:|
-| [Neurociencia general](Otros/neurociencia/neurociencia_general/resumen_neurociencia_general.pdf) | Henley · Hedges · Brain Facts | 102 | No |
+| [Neurociencia general](Otros/neurociencia/neurociencia_general/resumen_neurociencia_general.pdf) | Henley · Hedges · Brain Facts | 133 | Sí |
 | [Neurociencia computacional](Otros/neurociencia/neurociencia_computacional/resumen_neurociencia_computacional.pdf) | Izhikevich · Gerstner et al. · Deco–Kringelbach | 145 | Sí |
+
+En Neurociencia general las demostraciones son justificaciones: el experimento, el mecanismo o el cálculo en que los
+libros apoyan cada resultado.
 
 ### Física
 
