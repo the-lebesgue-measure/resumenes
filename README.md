@@ -46,7 +46,7 @@ demostraciones. Su bibliografía está en `UCR/<sigla>/referencias.bib`.
 
 | Tema | Archivo | Elaboración |
 |---|---|---|
-| Cálculo fraccionario | [calculofracionario.pdf](Otros/propios/matematicas/calculofracionario.pdf) | **Propio, mejorado con IA** |
+| Cálculo fraccionario | [calculofracionario.pdf](Otros/propios/matematicas/calculofracionario.pdf) | — |
 | Integración | [integracion.pdf](Otros/propios/matematicas/integracion.pdf) | Propio |
 | Génesis | [Genesis.pdf](Otros/propios/biblia/Genesis.pdf) | Propio |
 | Mateo | [Mateo.pdf](Otros/propios/biblia/Mateo.pdf) | Propio |
@@ -171,7 +171,6 @@ Los commits siguen [Conventional Commits](https://www.conventionalcommits.org/es
 | `Otros/matematicas/`, `Otros/computacion/`, `Otros/economia/`, `Otros/finanzas/`, `Otros/neurociencia/` y `Otros/fisica/` (todos los resúmenes) | Hecho con IA (Claude) |
 | `UCR/`: CA0411, CA0413–CA0416, CA0414 y CA0415 | Hecho con IA (Claude) |
 | `UCR/`: CA0203, CA0305, CA0308, CA0721–CA0821–CA0303 y MA0501 | Propio |
-| `Otros/propios/`: Cálculo fraccionario | Propio, mejorado con IA |
 | `Otros/propios/`: Integración, Génesis y Mateo | Propio |
 
 Cada carpeta de materia de `Otros/` incluye un README que lo indica. No todos los commits de estos resúmenes registran
