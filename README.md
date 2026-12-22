@@ -31,8 +31,16 @@ resumenes/
 | [resumen_CA0203.pdf](UCR/resumen_CA0203.pdf) | Curso CA0203 |
 | [resumen_CA0305.pdf](UCR/resumen_CA0305.pdf) | Curso CA0305 |
 | [resumen_CA0721_CA0821_CA0303.pdf](UCR/resumen_CA0721_CA0821_CA0303.pdf) | Cursos CA0721, CA0821 y CA0303 |
-| [resumen_numerico.pdf](UCR/resumen_numerico.pdf) | Análisis numérico |
-| [resumen_valoracion.pdf](UCR/resumen_valoracion.pdf) | Valoración |
+| [resumen_CA0308.pdf](UCR/resumen_CA0308.pdf) | Curso CA0308: Valoración de instrumentos financieros I |
+| [resumen_CA0411.pdf](UCR/resumen_CA0411.pdf) | Curso CA0411: Análisis de datos I |
+| [resumen_CA0413_CA0416.pdf](UCR/resumen_CA0413_CA0416.pdf) | Cursos CA0413 y CA0416: Seguros de no vida I y II |
+| [resumen_CA0414.pdf](UCR/resumen_CA0414.pdf) | Curso CA0414: Modelos lineales y de sobrevivencia |
+| [resumen_CA0415.pdf](UCR/resumen_CA0415.pdf) | Curso CA0415: Series de tiempo |
+| [resumen_MA0501.pdf](UCR/resumen_MA0501.pdf) | Curso MA0501: Análisis numérico I |
+
+Los resúmenes de CA0411, CA0413–CA0416, CA0414 y CA0415 siguen el temario de la carta al estudiante de cada curso y
+el formato de los resúmenes de materia: combinan varios libros, indican la fuente de cada enunciado e incluyen las
+demostraciones. Su bibliografía está en `UCR/<sigla>/referencias.bib`.
 
 ## Trabajos propios
 
@@ -74,7 +82,6 @@ Ordenadas de menor a mayor dificultad.
 | [Lógica y teoría de conjuntos](Otros/matematicas/logica_conjuntos/resumen_logica_conjuntos.pdf) | Halmos · Ciesielski · Bilaniuk · Bartoszyński–Judah | 103 | Sí |
 | [Criptografía matemática](Otros/matematicas/criptografia_matematica/resumen_criptografia_matematica.pdf) | Galbraith · Washington · Pass–shelat | 161 | Sí |
 | [Estadística matemática](Otros/matematicas/estadistica_matematica/resumen_estadistica_matematica.pdf) | Shao · Lehmann–Casella · Polyanskiy–Wu · Gelman et al. · Wakefield · Brockwell–Davis · Cryer–Chan · Härdle–Simar · Vershynin · Hernán–Robins · Shi–Choi · Zhou · Murray–Rice · Panaretos–Zemel · Dwork–Roth | 193 | Sí |
-| [Series de tiempo](Otros/matematicas/series_tiempo/resumen_series_tiempo.pdf) | Brockwell–Davis · Subba Rao · Hyndman–Athanasopoulos · Särkkä–Svensson · Gelman et al. · Petris | 90 | Sí |
 | [Teoría de la información](Otros/matematicas/teoria_informacion/resumen_teoria_informacion.pdf) | Polyanskiy–Wu · Gray · Guruswami–Rudra–Sudan | 38 | Sí |
 | [Teoría de la medida](Otros/matematicas/teoria_medida/resumen_teoria_medida.pdf) | Axler · Tao · Stein–Shakarchi | 140 | Sí |
 | [Topología diferencial](Otros/matematicas/topologia_diferencial/resumen_topologia_diferencial.pdf) | Shastri · Gurrin-Smith–Jeffrey · Cohen | 81 | Sí |
@@ -116,7 +123,6 @@ Ordenadas de menor a mayor dificultad.
 | [Macroeconomía](Otros/economia/macroeconomia/resumen_macroeconomia.pdf) | Mankiw (*Macroeconomía* y *Principios*) · Ok · Cochrane · Hasanov et al. · Bertsekas · Liberzon | 138 | Sí |
 | [Teoría de juegos y diseño de mecanismos](Otros/economia/teoria_juegos/resumen_teoria_juegos.pdf) | Karlin–Peres · Nisan et al. · Robinson–Goforth | 186 | Sí |
 | [Finanzas cuantitativas](Otros/finanzas/finanzas_cuantitativas/resumen_finanzas_cuantitativas.pdf) | Hull · Karatzas–Shreve · Di Nunno–Øksendal | 162 | Sí |
-| [Seguros de no vida](Otros/finanzas/seguros_no_vida/resumen_seguros_no_vida.pdf) | Frees (ed.) · Käärik · Wüthrich–Merz · Mack · Pärna · Martin-Löf–Sköllermo · Werner–Modlin · Friedland · Ruppert–Matteson · Rubinstein · Varian · NIIF 17 · SUGESE | 100 | Sí |
 
 ### Neurociencia
 
@@ -159,4 +165,5 @@ Los commits siguen [Conventional Commits](https://www.conventionalcommits.org/es
 
 Los resúmenes de materia de `Otros/` (matemáticas, computación, economía, finanzas y neurociencia) se elaboraron con
 Claude (Anthropic), y sus commits lo registran como coautor; cada una de esas carpetas incluye un README que lo
-indica. Los contenidos de `UCR/` y de `Otros/propios/` son propios.
+indica. También se elaboraron con Claude los resúmenes de CA0411, CA0413–CA0416, CA0414 y CA0415. Los demás
+contenidos de `UCR/` y los de `Otros/propios/` son propios.
