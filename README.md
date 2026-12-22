@@ -26,17 +26,17 @@ resumenes/
 
 ## Cursos de la UCR
 
-| Archivo | Contenido |
-|---|---|
-| [resumen_CA0203.pdf](UCR/resumen_CA0203.pdf) | Curso CA0203 |
-| [resumen_CA0305.pdf](UCR/resumen_CA0305.pdf) | Curso CA0305 |
-| [resumen_CA0721_CA0821_CA0303.pdf](UCR/resumen_CA0721_CA0821_CA0303.pdf) | Cursos CA0721, CA0821 y CA0303 |
-| [resumen_CA0308.pdf](UCR/resumen_CA0308.pdf) | Curso CA0308: Valoración de instrumentos financieros I |
-| [resumen_CA0411.pdf](UCR/resumen_CA0411.pdf) | Curso CA0411: Análisis de datos I |
-| [resumen_CA0413_CA0416.pdf](UCR/resumen_CA0413_CA0416.pdf) | Cursos CA0413 y CA0416: Seguros de no vida I y II |
-| [resumen_CA0414.pdf](UCR/resumen_CA0414.pdf) | Curso CA0414: Modelos lineales y de sobrevivencia |
-| [resumen_CA0415.pdf](UCR/resumen_CA0415.pdf) | Curso CA0415: Series de tiempo |
-| [resumen_MA0501.pdf](UCR/resumen_MA0501.pdf) | Curso MA0501: Análisis numérico I |
+| Archivo | Contenido | Elaboración |
+|---|---|---|
+| [resumen_CA0203.pdf](UCR/resumen_CA0203.pdf) | Curso CA0203 | Propio |
+| [resumen_CA0305.pdf](UCR/resumen_CA0305.pdf) | Curso CA0305 | Propio |
+| [resumen_CA0721_CA0821_CA0303.pdf](UCR/resumen_CA0721_CA0821_CA0303.pdf) | Cursos CA0721, CA0821 y CA0303 | Propio |
+| [resumen_CA0308.pdf](UCR/resumen_CA0308.pdf) | Curso CA0308: Valoración de instrumentos financieros I | Propio |
+| [resumen_CA0411.pdf](UCR/resumen_CA0411.pdf) | Curso CA0411: Análisis de datos I | **Hecho con IA (Claude)** |
+| [resumen_CA0413_CA0416.pdf](UCR/resumen_CA0413_CA0416.pdf) | Cursos CA0413 y CA0416: Seguros de no vida I y II | **Hecho con IA (Claude)** |
+| [resumen_CA0414.pdf](UCR/resumen_CA0414.pdf) | Curso CA0414: Modelos lineales y de sobrevivencia | **Hecho con IA (Claude)** |
+| [resumen_CA0415.pdf](UCR/resumen_CA0415.pdf) | Curso CA0415: Series de tiempo | **Hecho con IA (Claude)** |
+| [resumen_MA0501.pdf](UCR/resumen_MA0501.pdf) | Curso MA0501: Análisis numérico I | Propio |
 
 Los resúmenes de CA0411, CA0413–CA0416, CA0414 y CA0415 siguen el temario de la carta al estudiante de cada curso y
 el formato de los resúmenes de materia: combinan varios libros, indican la fuente de cada enunciado e incluyen las
@@ -52,6 +52,9 @@ demostraciones. Su bibliografía está en `UCR/<sigla>/referencias.bib`.
 | Mateo | [Mateo.pdf](Otros/propios/biblia/Mateo.pdf) |
 
 ## Resúmenes de materia
+
+**Todos los resúmenes de esta sección (matemáticas, computación, economía, finanzas, neurociencia y física) fueron
+hechos con IA (Claude, de Anthropic).**
 
 Cada resumen combina dos o más libros de referencia en un solo documento. Las definiciones, teoremas,
 proposiciones y modelos aparecen en recuadros, con las fórmulas principales destacadas, y cada recuadro indica el
@@ -161,9 +164,14 @@ Los commits siguen [Conventional Commits](https://www.conventionalcommits.org/es
 | `fix:` | Corrección de enunciados o de errores de compilación |
 | `chore:` | Reorganización de carpetas, `.gitignore`, eliminación de archivos |
 
-### Autoría
+### Autoría y uso de IA
 
-Los resúmenes de materia de `Otros/` (matemáticas, computación, economía, finanzas y neurociencia) se elaboraron con
-Claude (Anthropic), y sus commits lo registran como coautor; cada una de esas carpetas incluye un README que lo
-indica. También se elaboraron con Claude los resúmenes de CA0411, CA0413–CA0416, CA0414 y CA0415. Los demás
-contenidos de `UCR/` y los de `Otros/propios/` son propios.
+| Contenido | Elaboración |
+|---|---|
+| `Otros/matematicas/`, `Otros/computacion/`, `Otros/economia/`, `Otros/finanzas/`, `Otros/neurociencia/` y `Otros/fisica/` (todos los resúmenes) | Hecho con IA (Claude) |
+| `UCR/`: CA0411, CA0413–CA0416, CA0414 y CA0415 | Hecho con IA (Claude) |
+| `UCR/`: CA0203, CA0305, CA0308, CA0721–CA0821–CA0303 y MA0501 | Propio |
+| `Otros/propios/` | Propio |
+
+Cada carpeta de materia de `Otros/` incluye un README que lo indica. No todos los commits de estos resúmenes registran
+a Claude (Anthropic) como coautor; la referencia es esta tabla.
