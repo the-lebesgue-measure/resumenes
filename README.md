@@ -16,7 +16,7 @@ resumenes/
 └── Otros/
     ├── propios/             Trabajos propios
     │   ├── matematicas/     Cálculo fraccionario, integración
-    │   └── biblia/          Génesis, Mateo
+    │   └── biblia/          Génesis y Nuevo Testamento
     ├── matematicas/         ┐
     ├── computacion/         │
     ├── economia/            │ Resúmenes de materia en formato de libro,
@@ -50,6 +50,35 @@ demostraciones. Su bibliografía está en `UCR/<sigla>/referencias.bib`.
 | Integración | [integracion.pdf](Otros/propios/matematicas/integracion.pdf) | Propio |
 | Génesis | [Genesis.pdf](Otros/propios/biblia/Antiguo%20Testamento/Genesis.pdf) | Propio |
 | Mateo | [Mateo.pdf](Otros/propios/biblia/Nuevo%20Testamento/Mateo.pdf) | Propio |
+| Marcos | [Marcos.pdf](Otros/propios/biblia/Nuevo%20Testamento/Marcos.pdf) | Propio |
+| Lucas | [Lucas.pdf](Otros/propios/biblia/Nuevo%20Testamento/Lucas.pdf) | Propio |
+| Juan | [Juan.pdf](Otros/propios/biblia/Nuevo%20Testamento/Juan.pdf) | Propio |
+| Hechos de los Apóstoles | [Hechos.pdf](Otros/propios/biblia/Nuevo%20Testamento/Hechos.pdf) | Propio |
+| Romanos | [Romanos.pdf](Otros/propios/biblia/Nuevo%20Testamento/Romanos.pdf) | Propio |
+| 1 Corintios | [1Corintios.pdf](Otros/propios/biblia/Nuevo%20Testamento/1Corintios.pdf) | Propio |
+| 2 Corintios | [2Corintios.pdf](Otros/propios/biblia/Nuevo%20Testamento/2Corintios.pdf) | Propio |
+| Gálatas | [Galatas.pdf](Otros/propios/biblia/Nuevo%20Testamento/Galatas.pdf) | Propio |
+| Efesios | [Efesios.pdf](Otros/propios/biblia/Nuevo%20Testamento/Efesios.pdf) | Propio |
+| Filipenses | [Filipenses.pdf](Otros/propios/biblia/Nuevo%20Testamento/Filipenses.pdf) | Propio |
+| Colosenses | [Colosenses.pdf](Otros/propios/biblia/Nuevo%20Testamento/Colosenses.pdf) | Propio |
+| 1 Tesalonicenses | [1Tesalonicenses.pdf](Otros/propios/biblia/Nuevo%20Testamento/1Tesalonicenses.pdf) | Propio |
+| 2 Tesalonicenses | [2Tesalonicenses.pdf](Otros/propios/biblia/Nuevo%20Testamento/2Tesalonicenses.pdf) | Propio |
+| 1 Timoteo | [1Timoteo.pdf](Otros/propios/biblia/Nuevo%20Testamento/1Timoteo.pdf) | Propio |
+| 2 Timoteo | [2Timoteo.pdf](Otros/propios/biblia/Nuevo%20Testamento/2Timoteo.pdf) | Propio |
+| Tito | [Tito.pdf](Otros/propios/biblia/Nuevo%20Testamento/Tito.pdf) | Propio |
+| Filemón | [Filemon.pdf](Otros/propios/biblia/Nuevo%20Testamento/Filemon.pdf) | Propio |
+| Hebreos | [Hebreos.pdf](Otros/propios/biblia/Nuevo%20Testamento/Hebreos.pdf) | Propio |
+| Santiago | [Santiago.pdf](Otros/propios/biblia/Nuevo%20Testamento/Santiago.pdf) | Propio |
+| 1 Pedro | [1Pedro.pdf](Otros/propios/biblia/Nuevo%20Testamento/1Pedro.pdf) | Propio |
+| 2 Pedro | [2Pedro.pdf](Otros/propios/biblia/Nuevo%20Testamento/2Pedro.pdf) | Propio |
+| 1 Juan | [1Juan.pdf](Otros/propios/biblia/Nuevo%20Testamento/1Juan.pdf) | Propio |
+| 2 Juan | [2Juan.pdf](Otros/propios/biblia/Nuevo%20Testamento/2Juan.pdf) | Propio |
+| 3 Juan | [3Juan.pdf](Otros/propios/biblia/Nuevo%20Testamento/3Juan.pdf) | Propio |
+| Judas | [Judas.pdf](Otros/propios/biblia/Nuevo%20Testamento/Judas.pdf) | Propio |
+| Apocalipsis | [Apocalipsis.pdf](Otros/propios/biblia/Nuevo%20Testamento/Apocalipsis.pdf) | Propio |
+
+Los libros del Nuevo Testamento usan el texto en español de la Reina-Valera 1909 (dominio público) y el texto griego
+SBLGNT (© 2010 Society of Biblical Literature y Logos Bible Software).
 
 ## Resúmenes de materia
 
@@ -174,7 +203,7 @@ Los commits siguen [Conventional Commits](https://www.conventionalcommits.org/es
 | `Otros/matematicas/`, `Otros/computacion/`, `Otros/economia/`, `Otros/finanzas/`, `Otros/neurociencia/` y `Otros/fisica/` (todos los resúmenes) | Hecho con IA (Claude) |
 | `UCR/`: CA0411, CA0413–CA0416, CA0414 y CA0415 | Hecho con IA (Claude) |
 | `UCR/`: CA0203, CA0306, CA0308, CA0721–CA0821–CA0303 y MA0501 | Propio |
-| `Otros/propios/`: Integración, Génesis y Mateo | Propio |
+| `Otros/propios/`: Integración, Génesis y Nuevo Testamento | Propio |
 
 Cada carpeta de materia de `Otros/` incluye un README que lo indica. No todos los commits de estos resúmenes registran
 a Claude (Anthropic) como coautor; la referencia es esta tabla.
