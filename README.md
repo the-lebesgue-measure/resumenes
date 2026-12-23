@@ -81,7 +81,8 @@ Los libros del Nuevo Testamento usan el texto en español de la Reina-Valera 190
 SBLGNT (© 2010 Society of Biblical Literature y Logos Bible Software).
 
 **Aviso:** en los libros del Nuevo Testamento, el texto de estas fuentes se copió y pegó en LaTeX con IA (Claude, de
-Anthropic). En Mateo, esto se aplica solo al texto en español.
+Anthropic). En Mateo, esto se aplica solo al texto en español. En los demás libros, los títulos y las traducciones
+palabra por palabra también se generaron con Claude, salvo en el capítulo 1 de Marcos.
 
 ## Resúmenes de materia
 
@@ -206,7 +207,7 @@ Los commits siguen [Conventional Commits](https://www.conventionalcommits.org/es
 | `Otros/matematicas/`, `Otros/computacion/`, `Otros/economia/`, `Otros/finanzas/`, `Otros/neurociencia/` y `Otros/fisica/` (todos los resúmenes) | Hecho con IA (Claude) |
 | `UCR/`: CA0411, CA0413–CA0416, CA0414 y CA0415 | Hecho con IA (Claude) |
 | `UCR/`: CA0203, CA0306, CA0308, CA0721–CA0821–CA0303 y MA0501 | Propio |
-| `Otros/propios/`: Integración, Génesis y Nuevo Testamento | Propio (en el Nuevo Testamento, texto de las fuentes pegado con Claude) |
+| `Otros/propios/`: Integración, Génesis y Nuevo Testamento | Propio (en el Nuevo Testamento, texto de las fuentes pegado con Claude; títulos y traducciones palabra por palabra generados con Claude, salvo en Mateo y Marcos 1) |
 
 Cada carpeta de materia de `Otros/` incluye un README que lo indica. No todos los commits de estos resúmenes registran
 a Claude (Anthropic) como coautor; la referencia es esta tabla.
