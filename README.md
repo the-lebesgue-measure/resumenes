@@ -143,8 +143,8 @@ Ordenadas de menor a mayor dificultad.
 | Materia | Libros | Págs. | Demostraciones |
 |---|---|--:|:-:|
 | [Algoritmos y estructuras de datos](Otros/computacion/algoritmos_estructuras_datos/resumen_algoritmos_estructuras_datos.pdf) | Erickson · Wirth | 73 | Sí |
-| [C++ I: el lenguaje](Otros/computacion/cpp/cpp_lenguaje/resumen_cpp_lenguaje.pdf) | Eijkhout · Duffy · Stephens et al. | 40 | Sí |
-| [C++ II: la biblioteca estándar](Otros/computacion/cpp/cpp_biblioteca/resumen_cpp_biblioteca.pdf) | Eijkhout · Duffy · Stephens et al. | 28 | Sí |
+| [C++ I: el lenguaje](Otros/computacion/cpp/cpp_lenguaje/resumen_cpp_lenguaje.pdf) | Eijkhout · Duffy · Stephens et al. · Stroustrup–Sutter | 49 | Sí |
+| [C++ II: la biblioteca estándar](Otros/computacion/cpp/cpp_biblioteca/resumen_cpp_biblioteca.pdf) | Eijkhout · Duffy · Stephens et al. · Stroustrup–Sutter | 36 | Sí |
 | [C++ III: programación genérica y diseño](Otros/computacion/cpp/cpp_diseno/resumen_cpp_diseno.pdf) | Stepanov–McJones · Alexandrescu · Gamma et al. · Joshi · Duffy | 30 | Sí |
 | [C++ IV: rendimiento, numérica y paralelismo](Otros/computacion/cpp/cpp_rendimiento/resumen_cpp_rendimiento.pdf) | Eijkhout · Fog · Duffy | 29 | Sí |
 | [Computación e información cuántica](Otros/computacion/computacion_cuantica/resumen_computacion_cuantica.pdf) | de Wolf · Preskill · Watrous | 130 | Sí |
@@ -158,7 +158,7 @@ Ordenadas de menor a mayor dificultad.
 |---|---|--:|:-:|
 | [Microeconomía](Otros/economia/microeconomia/resumen_microeconomia.pdf) | Rubinstein · Ok · Varian · Pindyck–Rubinfeld · Miller · Nachbar · Echenique · Border · Stole | 142 | Sí |
 | [Macroeconomía](Otros/economia/macroeconomia/resumen_macroeconomia.pdf) | Mankiw (*Macroeconomía* y *Principios*) · Ok · Cochrane · Hasanov et al. · Bertsekas · Liberzon · Sargent–Stachurski · Campante et al. | 200 | Sí |
-| [Teoría de juegos y diseño de mecanismos](Otros/economia/teoria_juegos/resumen_teoria_juegos.pdf) | Karlin–Peres · Nisan et al. · Robinson–Goforth | 195 | Sí |
+| [Teoría de juegos y diseño de mecanismos](Otros/economia/teoria_juegos/resumen_teoria_juegos.pdf) | Karlin–Peres · Nisan et al. · Robinson–Goforth · Yildiz · Echenique | 213 | Sí |
 | [Finanzas cuantitativas](Otros/finanzas/finanzas_cuantitativas/resumen_finanzas_cuantitativas.pdf) | Hull · Karatzas–Shreve · Di Nunno–Øksendal | 162 | Sí |
 
 ### Neurociencia
