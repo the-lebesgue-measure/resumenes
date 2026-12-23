@@ -49,6 +49,7 @@ demostraciones. Su bibliografía está en `UCR/<sigla>/referencias.bib`.
 | Cálculo fraccionario | [calculofracionario.pdf](Otros/propios/matematicas/calculofracionario.pdf) | Propio |
 | Integración | [integracion.pdf](Otros/propios/matematicas/integracion.pdf) | Propio |
 | Génesis | [Genesis.pdf](Otros/propios/biblia/Antiguo%20Testamento/Genesis.pdf) | Propio |
+| Nuevo Testamento completo (los 27 libros en un tomo) | [NuevoTestamento.pdf](Otros/propios/biblia/Nuevo%20Testamento/NuevoTestamento.pdf) | Propio |
 | Mateo | [Mateo.pdf](Otros/propios/biblia/Nuevo%20Testamento/Mateo.pdf) | Propio |
 | Marcos | [Marcos.pdf](Otros/propios/biblia/Nuevo%20Testamento/Marcos.pdf) | Propio |
 | Lucas | [Lucas.pdf](Otros/propios/biblia/Nuevo%20Testamento/Lucas.pdf) | Propio |
