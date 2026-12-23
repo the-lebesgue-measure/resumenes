@@ -83,7 +83,7 @@ Ordenadas de menor a mayor dificultad.
 | [Álgebra abstracta](Otros/matematicas/algebra_abstracta/resumen_algebra_abstracta.pdf) | Lovett · Lang · Ford | 160 | Sí |
 | [Cálculo fraccionario](Otros/matematicas/calculo_fraccionario/resumen_calculo_fraccionario.pdf) | Diethelm · Balachandran · Gorenflo–Mainardi | 132 | Sí |
 | [Lógica y teoría de conjuntos](Otros/matematicas/logica_conjuntos/resumen_logica_conjuntos.pdf) | Halmos · Ciesielski · Bilaniuk · Bartoszyński–Judah | 103 | Sí |
-| [Criptografía matemática](Otros/matematicas/criptografia_matematica/resumen_criptografia_matematica.pdf) | Galbraith · Washington · Pass–shelat | 161 | Sí |
+| [Criptografía matemática](Otros/matematicas/criptografia_matematica/resumen_criptografia_matematica.pdf) | Galbraith · Washington · Pass–shelat | 167 | Sí |
 | [Estadística matemática](Otros/matematicas/estadistica_matematica/resumen_estadistica_matematica.pdf) | Shao · Lehmann–Casella · Polyanskiy–Wu · Gelman et al. · Wakefield · Brockwell–Davis · Cryer–Chan · Härdle–Simar · Vershynin · Hernán–Robins · Shi–Choi · Zhou · Murray–Rice · Panaretos–Zemel · Dwork–Roth | 193 | Sí |
 | [Teoría de la información](Otros/matematicas/teoria_informacion/resumen_teoria_informacion.pdf) | Polyanskiy–Wu · Gray · Guruswami–Rudra–Sudan | 38 | Sí |
 | [Teoría de la medida](Otros/matematicas/teoria_medida/resumen_teoria_medida.pdf) | Axler · Tao · Stein–Shakarchi | 141 | Sí |
