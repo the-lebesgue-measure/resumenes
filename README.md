@@ -102,7 +102,7 @@ Ordenadas de menor a mayor dificultad.
 | [Teoría analítica de números](Otros/matematicas/teoria_analitica_numeros/resumen_teoria_analitica_numeros.pdf) | Apostol · Kedlaya · Tao | 94 | Sí |
 | [Topología algebraica](Otros/matematicas/topologia_algebraica/resumen_topologia_algebraica.pdf) | Hatcher · Shastri · Hatcher (*Vector Bundles and K-Theory*) | 127 | Sí |
 | [Teoría de números](Otros/matematicas/teoria_numeros/resumen_teoria_numeros.pdf) | Apostol · Milne · Szamuely | 135 | Sí |
-| [Geometría algebraica](Otros/matematicas/geometria_algebraica/resumen_geometria_algebraica.pdf) | Clader–Ross · *The Stacks Project* (cap. 26) · Conrad | 103 | Sí |
+| [Geometría algebraica](Otros/matematicas/geometria_algebraica/resumen_geometria_algebraica.pdf) | Clader–Ross · *The Stacks Project* (cap. 26) · Conrad | 143 | Sí |
 
 ### Computación
 
