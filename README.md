@@ -176,7 +176,7 @@ libros apoyan cada resultado.
 | Materia | Libros | Págs. | Demostraciones |
 |---|---|--:|:-:|
 | [Relatividad general](Otros/fisica/relatividad_general/resumen_relatividad_general.pdf) | Reall · Carroll · Gourgoulhon · Choquet-Bruhat | 86 | Sí |
-| [Mecánica clásica](Otros/fisica/mecanica_clasica/resumen_mecanica_clasica.pdf) | Seri · Tong · Wunsch · Usher · Chenciner | 65 | Sí |
+| [Mecánica clásica](Otros/fisica/mecanica_clasica/resumen_mecanica_clasica.pdf) | Seri · Tong · Wunsch · Usher · Chenciner · Pöschel | 74 | Sí |
 | [Mecánica cuántica](Otros/matematicas/mecanica_cuantica/resumen_mecanica_cuantica.pdf) | Hall · Tong · Landsman | 172 | Sí |
 | [Teoría cuántica de campos](Otros/fisica/teoria_cuantica_campos/resumen_teoria_cuantica_campos.pdf) | Tong · van Baal · Aitchison–Hey | 77 | Sí |
 
