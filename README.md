@@ -144,7 +144,7 @@ libros apoyan cada resultado.
 | [Relatividad general](Otros/fisica/relatividad_general/resumen_relatividad_general.pdf) | Reall · Carroll · Gourgoulhon · Choquet-Bruhat | 86 | Sí |
 | [Mecánica clásica](Otros/fisica/mecanica_clasica/resumen_mecanica_clasica.pdf) | Seri · Tong · Wunsch · Usher | 46 | Sí |
 | [Mecánica cuántica](Otros/matematicas/mecanica_cuantica/resumen_mecanica_cuantica.pdf) | Hall · Tong · Landsman | 172 | Sí |
-| [Teoría cuántica de campos](Otros/fisica/teoria_cuantica_campos/resumen_teoria_cuantica_campos.pdf) | Tong · van Baal · Aitchison–Hey | 58 | Sí |
+| [Teoría cuántica de campos](Otros/fisica/teoria_cuantica_campos/resumen_teoria_cuantica_campos.pdf) | Tong · van Baal · Aitchison–Hey | 77 | Sí |
 
 ## Funcionamiento
 
