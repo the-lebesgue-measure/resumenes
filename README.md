@@ -29,7 +29,7 @@ resumenes/
 | Archivo | Contenido | Elaboración |
 |---|---|---|
 | [resumen_CA0203.pdf](UCR/resumen_CA0203.pdf) | Curso CA0203: Teoría del interés | Propio |
-| [resumen_CA0305.pdf](UCR/resumen_CA0305.pdf) | Curso CA0305: Contingencias de vida | Propio |
+| [resumen_CA0306.pdf](UCR/resumen_CA0306.pdf) | Curso CA0306: Contingencias de vida | Propio |
 | [resumen_CA0721_CA0821_CA0303.pdf](UCR/resumen_CA0721_CA0821_CA0303.pdf) | Cursos CA0721, CA0821 y CA0303: Probabilidad, Procesos estocásticos y Estadística actuarial I | Propio |
 | [resumen_CA0308.pdf](UCR/resumen_CA0308.pdf) | Curso CA0308: Valoración de instrumentos financieros I | Propio |
 | [resumen_CA0411.pdf](UCR/resumen_CA0411.pdf) | Curso CA0411: Análisis de datos I | **Hecho con IA (Claude)** |
@@ -173,7 +173,7 @@ Los commits siguen [Conventional Commits](https://www.conventionalcommits.org/es
 |---|---|
 | `Otros/matematicas/`, `Otros/computacion/`, `Otros/economia/`, `Otros/finanzas/`, `Otros/neurociencia/` y `Otros/fisica/` (todos los resúmenes) | Hecho con IA (Claude) |
 | `UCR/`: CA0411, CA0413–CA0416, CA0414 y CA0415 | Hecho con IA (Claude) |
-| `UCR/`: CA0203, CA0305, CA0308, CA0721–CA0821–CA0303 y MA0501 | Propio |
+| `UCR/`: CA0203, CA0306, CA0308, CA0721–CA0821–CA0303 y MA0501 | Propio |
 | `Otros/propios/`: Integración, Génesis y Mateo | Propio |
 
 Cada carpeta de materia de `Otros/` incluye un README que lo indica. No todos los commits de estos resúmenes registran
