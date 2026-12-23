@@ -157,7 +157,7 @@ Ordenadas de menor a mayor dificultad.
 | Materia | Libros | Págs. | Demostraciones |
 |---|---|--:|:-:|
 | [Microeconomía](Otros/economia/microeconomia/resumen_microeconomia.pdf) | Rubinstein · Ok · Varian · Pindyck–Rubinfeld · Miller · Nachbar · Echenique · Border · Stole | 142 | Sí |
-| [Macroeconomía](Otros/economia/macroeconomia/resumen_macroeconomia.pdf) | Mankiw (*Macroeconomía* y *Principios*) · Ok · Cochrane · Hasanov et al. · Bertsekas · Liberzon · Sargent–Stachurski · Campante et al. | 200 | Sí |
+| [Macroeconomía](Otros/economia/macroeconomia/resumen_macroeconomia.pdf) | Mankiw (*Macroeconomía* y *Principios*) · Ok · Cochrane · Hasanov et al. · Bertsekas · Liberzon · Sargent–Stachurski · Campante et al. · Açıkgöz · Werning (MIT OCW) | 216 | Sí |
 | [Teoría de juegos y diseño de mecanismos](Otros/economia/teoria_juegos/resumen_teoria_juegos.pdf) | Karlin–Peres · Nisan et al. · Robinson–Goforth · Yildiz · Echenique | 213 | Sí |
 | [Finanzas cuantitativas](Otros/finanzas/finanzas_cuantitativas/resumen_finanzas_cuantitativas.pdf) | Hull · Karatzas–Shreve · Di Nunno–Øksendal | 162 | Sí |
 
