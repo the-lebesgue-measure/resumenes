@@ -6,6 +6,7 @@ si el programa termina con código 0, todas las comprobaciones se han superado.
 | Fichero | Contenido |
 |---|---|
 | `cap01_fundamentos.cpp` | Capítulo 1: fundamentos (rendimiento, multiplexación, congestión, encapsulación, jitter y sockets TCP) |
+| `cap02_enlaces.cpp` | Capítulo 2: enlaces directos (codificación, entramado, suma de Internet, CRC, ventana deslizante y contienda en Ethernet) |
 
 `cap01_fundamentos.cpp` abre una conexión TCP en la propia máquina (127.0.0.1), en un puerto libre que elige el sistema.
 
