@@ -160,6 +160,7 @@ Ordenadas de menor a mayor dificultad.
 | [Geometría euclidiana y proyectiva](Otros/matematicas/geometria_euclidiana_proyectiva/resumen_geometria_euclidiana_proyectiva.pdf) | Baragar · Petrunin · Goldman | 110 | Sí |
 | [Ecuaciones diferenciales ordinarias](Otros/matematicas/ecuaciones_diferenciales_ordinarias/resumen_ecuaciones_diferenciales_ordinarias.pdf) | Arnold · Teschl · Kuehn | 131 | Sí |
 | [Teoría de grafos](Otros/matematicas/teoria_grafos/resumen_teoria_grafos.pdf) | Diestel · Sudakov · Nachmias | 138 | Sí |
+| [Ciencia de redes](Otros/matematicas/ciencia_redes/resumen_ciencia_redes.pdf) | Barabási · Easley–Kleinberg · Newman | 148 | Parcial |
 | [Optimización convexa](Otros/matematicas/optimizacion_convexa/resumen_optimizacion_convexa.pdf) | Boyd–Vandenberghe · Bubeck · Güler | 114 | Sí |
 | [Análisis complejo](Otros/matematicas/analisis_complejo/resumen_analisis_complejo.pdf) | Stein–Shakarchi · Beck et al. · McMullen | 118 | Sí |
 | [Álgebra abstracta](Otros/matematicas/algebra_abstracta/resumen_algebra_abstracta.pdf) | Lovett · Lang · Ford | 160 | Sí |
@@ -228,6 +229,7 @@ libros apoyan cada resultado.
 | [Mecánica clásica](Otros/fisica/mecanica_clasica/resumen_mecanica_clasica.pdf) | Seri · Tong · Wunsch · Usher · Chenciner · Pöschel | 74 | Sí |
 | [Mecánica cuántica](Otros/matematicas/mecanica_cuantica/resumen_mecanica_cuantica.pdf) | Hall · Tong · Landsman | 172 | Sí |
 | [Teoría cuántica de campos](Otros/fisica/teoria_cuantica_campos/resumen_teoria_cuantica_campos.pdf) | Tong · van Baal · Aitchison–Hey | 77 | Sí |
+| [Cosmología](Otros/fisica/cosmologia/resumen_cosmologia.pdf) | Tong · Baumann · Wright · Fraknoi–Morrison–Wolff · Laine–Procacci | 144 | Parcial (deducciones) |
 | [Electromagnetismo](Otros/fisica/electromagnetismo/resumen_electromagnetismo.pdf) | Tong · Likharev · Feynman–Leighton–Sands | 15 | En curso (capítulos 1 y 2 de 12) |
 | [Mecánica estadística y termodinámica](Otros/fisica/mecanica_estadistica/resumen_mecanica_estadistica.pdf) | Tong · Arovas · Wilde · Planck | 24 | En curso (capítulos 1 y 2 de 12) |
 
