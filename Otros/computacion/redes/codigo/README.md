@@ -1,0 +1,26 @@
+# Código de «Redes de computadoras»
+
+Cada fichero programa la teoría de un capítulo del resumen y la comprueba con `assert`:
+si el programa termina con código 0, todas las comprobaciones se han superado.
+
+| Fichero | Contenido |
+|---|---|
+| `cap01_fundamentos.cpp` | Capítulo 1: fundamentos (rendimiento, multiplexación, congestión, encapsulación, jitter y sockets TCP) |
+
+`cap01_fundamentos.cpp` abre una conexión TCP en la propia máquina (127.0.0.1), en un puerto libre que elige el sistema.
+
+## Compilar y ejecutar
+
+Con CMake (3.25 o posterior) y un compilador de C++23 (probado con GCC 13.3 en Linux):
+
+```sh
+cmake -S . -B build -G Ninja
+cmake --build build
+ctest --test-dir build --output-on-failure
+```
+
+Un fichero suelto (en Windows con MinGW, añadir `-lws2_32 -static`):
+
+```sh
+g++ -std=c++23 -O2 -Wall -Wextra -Werror -pedantic -pthread cap01_*.cpp -o cap01 && ./cap01
+```

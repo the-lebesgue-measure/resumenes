@@ -199,6 +199,7 @@ Ordenadas de menor a mayor dificultad.
 | [Criptografía](Otros/computacion/criptografia/resumen_criptografia.pdf) | Boneh–Shoup · Goldwasser–Bellare · Barak | 164 | Sí |
 | [Inteligencia artificial](Otros/computacion/inteligencia_artificial/resumen_inteligencia_artificial.pdf) | Prince · Zhang et al. · Aggarwal · Murphy | 249 | Sí |
 | [Estructuras de la inteligencia artificial](Otros/computacion/estructuras_ia/resumen_estructuras_ia.pdf) | Prince · Bronstein et al. · Zhang et al. · Murphy · Roberts–Yaida · Sutton–Barto · Bertsekas · Jurafsky–Martin · Zong et al. · Chen–Takamura · Schulz–Bauckhage · Bach | 54 | Sí |
+| [Redes de computadoras](Otros/computacion/redes/resumen_redes.pdf) | Peterson–Davie | 11 | En curso (capítulo 1 de 12) |
 
 ### Economía y finanzas
 
