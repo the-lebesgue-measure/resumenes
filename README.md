@@ -234,7 +234,7 @@ libros apoyan cada resultado.
 
 | Materia | Obras | Págs. | Estado |
 |---|---|--:|:-:|
-| [Ética y filosofía política](Otros/filosofia/etica_filosofia_politica/resumen_etica_filosofia_politica.pdf) | Aristóteles, *Ética a Nicómaco* (libros I, II, III, VI y X) | 12 | En curso (capítulo 1) |
+| [Ética y filosofía política](Otros/filosofia/etica_filosofia_politica/resumen_etica_filosofia_politica.pdf) | Aristóteles, *Ética a Nicómaco* (salvo el libro IV) · Kant, *Fundamentación de la metafísica de las costumbres* · Mill, *El utilitarismo* · Moore, *Principia Ethica* (selección) | 34 | En curso (capítulos 1 a 4) |
 
 En filosofía no hay demostraciones: cada tesis se presenta con sus argumentos, de las premisas a la conclusión, y con
 las objeciones y respuestas que da la obra.
