@@ -1,7 +1,7 @@
 # Resúmenes académicos
 
 Resúmenes de materia en español, en formato de libro (matemáticas, computación, economía, finanzas, neurociencia, física y
-filosofía), y algunos trabajos propios.
+filosofía).
 
 Los resúmenes de los cursos de la Universidad de Costa Rica están en
 [resumenes_ucr](https://github.com/the-lebesgue-measure/resumenes_ucr), y el Antiguo y el Nuevo Testamento, en
@@ -20,16 +20,8 @@ resumenes_academicos/
 ├── finanzas/            │ Resúmenes de materia en formato de libro,
 ├── neurociencia/        │ uno por carpeta: <materia>/resumen_<materia>.pdf
 ├── fisica/              │
-├── filosofia/           ┘
-└── trabajos_propios/    Cálculo fraccionario, integración
+└── filosofia/           ┘
 ```
-
-## Trabajos propios
-
-| Tema | Archivo | Elaboración |
-|---|---|---|
-| Cálculo fraccionario | [calculofracionario.pdf](trabajos_propios/calculofracionario.pdf) | Propio |
-| Integración | [integracion.pdf](trabajos_propios/integracion.pdf) | Propio |
 
 ## Resúmenes de materia
 
@@ -167,7 +159,6 @@ Los commits siguen [Conventional Commits](https://www.conventionalcommits.org/es
 | Contenido | Elaboración |
 |---|---|
 | `matematicas/`, `computacion/`, `economia/`, `finanzas/`, `neurociencia/`, `fisica/` y `filosofia/` (todos los resúmenes) | Hecho con IA (Claude) |
-| `trabajos_propios/`: Cálculo fraccionario e Integración | Propio |
 
 Cada carpeta de materia incluye un README que lo indica. No todos los commits de estos resúmenes registran
 a Claude (Anthropic) como coautor; la referencia es esta tabla.
