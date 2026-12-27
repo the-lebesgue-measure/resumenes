@@ -119,7 +119,7 @@ libros apoyan cada resultado.
 | [Mecánica clásica](fisica/mecanica_clasica/resumen_mecanica_clasica.pdf) | Seri · Tong · Wunsch · Usher · Chenciner · Pöschel | 74 | Sí |
 | [Mecánica cuántica](matematicas/mecanica_cuantica/resumen_mecanica_cuantica.pdf) | Hall · Tong · Landsman | 172 | Sí |
 | [Teoría cuántica de campos](fisica/teoria_cuantica_campos/resumen_teoria_cuantica_campos.pdf) | Tong · van Baal · Aitchison–Hey | 77 | Sí |
-| [Cosmología](fisica/cosmologia/resumen_cosmologia.pdf) | Tong · Baumann · Wright · Fraknoi–Morrison–Wolff · Laine–Procacci | 144 | Parcial (deducciones) |
+| [Cosmología](fisica/cosmologia/resumen_cosmologia.pdf) | Tong · Baumann · Wright · Fraknoi–Morrison–Wolff · Laine–Procacci | 147 | Parcial (deducciones) |
 | [Electromagnetismo](fisica/electromagnetismo/resumen_electromagnetismo.pdf) | Tong · Likharev · Feynman–Leighton–Sands | 58 | En curso (capítulos 1 a 8 de 12) |
 | [Mecánica estadística y termodinámica](fisica/mecanica_estadistica/resumen_mecanica_estadistica.pdf) | Tong · Arovas · Wilde · Planck · Gibbs · Baxter | 70 | En curso (capítulos 1 a 6 de 12) |
 
