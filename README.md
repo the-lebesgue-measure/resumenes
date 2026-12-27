@@ -2,7 +2,7 @@
 
 El repositorio reúne tres grupos de documentos en LaTeX: los resúmenes de los cursos de la Universidad de
 Costa Rica (UCR), los trabajos propios y una serie de resúmenes de materia en formato de libro
-(matemáticas, computación, economía, finanzas y neurociencia).
+(matemáticas, computación, economía, finanzas, neurociencia, física y filosofía).
 
 Se publican únicamente los PDF compilados, las bibliografías (`.bib`) y los archivos README. Los fuentes
 `.tex` y los archivos auxiliares de LaTeX se mantienen en local y están excluidos mediante `.gitignore`.
@@ -21,7 +21,9 @@ resumenes/
     ├── computacion/         │
     ├── economia/            │ Resúmenes de materia en formato de libro,
     ├── finanzas/            │ uno por carpeta: <materia>/resumen_<materia>.pdf
-    └── neurociencia/        ┘
+    ├── neurociencia/        │
+    ├── fisica/              │
+    └── filosofia/           ┘
 ```
 
 ## Cursos de la UCR
@@ -133,8 +135,8 @@ solo se revisaron por muestreo.
 
 ## Resúmenes de materia
 
-**Todos los resúmenes de esta sección (matemáticas, computación, economía, finanzas, neurociencia y física) fueron
-hechos con IA (Claude, de Anthropic).**
+**Todos los resúmenes de esta sección (matemáticas, computación, economía, finanzas, neurociencia, física y
+filosofía) fueron hechos con IA (Claude, de Anthropic).**
 
 Cada resumen combina dos o más libros de referencia en un solo documento. Las definiciones, teoremas,
 proposiciones y modelos aparecen en recuadros, con las fórmulas principales destacadas, y cada recuadro indica el
@@ -226,6 +228,15 @@ libros apoyan cada resultado.
 | [Mecánica cuántica](Otros/matematicas/mecanica_cuantica/resumen_mecanica_cuantica.pdf) | Hall · Tong · Landsman | 172 | Sí |
 | [Teoría cuántica de campos](Otros/fisica/teoria_cuantica_campos/resumen_teoria_cuantica_campos.pdf) | Tong · van Baal · Aitchison–Hey | 77 | Sí |
 
+### Filosofía
+
+| Materia | Obras | Págs. | Estado |
+|---|---|--:|:-:|
+| [Ética y filosofía política](Otros/filosofia/etica_filosofia_politica/resumen_etica_filosofia_politica.pdf) | Aristóteles, *Ética a Nicómaco* (libros I, II, III, VI y X) | 12 | En curso (capítulo 1) |
+
+En filosofía no hay demostraciones: cada tesis se presenta con sus argumentos, de las premisas a la conclusión, y con
+las objeciones y respuestas que da la obra.
+
 ## Funcionamiento
 
 1. **Redacción.** Cada resumen se escribe en LaTeX: un archivo principal `resumen_<materia>.tex` y un archivo por
@@ -251,7 +262,7 @@ Los commits siguen [Conventional Commits](https://www.conventionalcommits.org/es
 
 | Contenido | Elaboración |
 |---|---|
-| `Otros/matematicas/`, `Otros/computacion/`, `Otros/economia/`, `Otros/finanzas/`, `Otros/neurociencia/` y `Otros/fisica/` (todos los resúmenes) | Hecho con IA (Claude) |
+| `Otros/matematicas/`, `Otros/computacion/`, `Otros/economia/`, `Otros/finanzas/`, `Otros/neurociencia/`, `Otros/fisica/` y `Otros/filosofia/` (todos los resúmenes) | Hecho con IA (Claude) |
 | `UCR/`: CA0411, CA0413–CA0416, CA0414 y CA0415 | Hecho con IA (Claude) |
 | `UCR/`: CA0203, CA0306, CA0308, CA0721–CA0821–CA0303 y MA0501 | Propio |
 | `Otros/propios/`: Integración, Antiguo Testamento y Nuevo Testamento | Propio (en el Antiguo y el Nuevo Testamento, texto de las fuentes pegado con Claude; títulos y traducciones palabra por palabra generados con Claude, salvo en Génesis 1–10, Mateo y Marcos 1) |
