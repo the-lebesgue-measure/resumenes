@@ -221,6 +221,25 @@ int main() {
     assert(cerca(2 * 0.050 * 45e6, 4.5e6));                     // el libro: 5,5e6 bits
     assert(cerca(352.0 * 240 * 24 * 30, 60.8e6, 1e-3));         // el libro: 75 Mbps
 
+    // D, 7.1.1 y ejercicio 9: almacenamiento y reenvío de M paquetes por N enlaces.
+    const auto cadena = [](int m, int n, double t, double prop) {
+        std::vector<double> libre(static_cast<std::size_t>(n), 0.0);
+        double llegada = 0;
+        for (int i = 0; i < m; ++i) {
+            llegada = 0;
+            for (double& l : libre) { l = std::max(l, llegada) + t; llegada = l + prop; }
+        }
+        return llegada;
+    };
+    assert(cerca(cadena(1, 2, 200, 40), 480) && cerca(cadena(2, 2, 100, 40), 380));
+    for (int m = 1; m <= 6; ++m)
+        for (int n = 1; n <= 6; ++n) assert(cerca(cadena(m, n, 1, 0), m + n - 1));
+
+    // D, 7.3.1: bits enviados en total con una tasa de error de 1e-4.
+    assert(cerca(1e6 / std::pow(1 - 1e-4, 1000), 1.105e6, 1e-3));
+    assert(cerca(1e6 / std::pow(1 - 1e-4, 20000), 7.39e6, 1e-3));
+    assert(cerca(0.1 * 1e9 / 8 / 1500, 8333, 1e-3));            // el libro: 800 paquetes
+
     // Solo el primer flujo tiene datos: STDM malgasta los turnos de los demás.
     assert(turnos_stdm({4, 0, 0}) == 10);                       // termina en el décimo turno
     assert(estadistica({4, 0, 0}).size() == 4);

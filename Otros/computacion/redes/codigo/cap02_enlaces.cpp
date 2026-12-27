@@ -216,6 +216,37 @@ int contienda(int estaciones, std::mt19937& gen) {
     return -1;
 }
 
+// Hamming de 8 + 4 bits (D, 7.4.2.1): paridad total y paridad por cada cifra de la posición.
+std::string hamming(const std::string& d) {
+    int p[4]{};
+    for (unsigned i = 0; i < 8; ++i)
+        if (d[i] == '1') { p[0] ^= 1; p[1] ^= i >> 2U & 1U; p[2] ^= i >> 1U & 1U; p[3] ^= i & 1U; }
+    std::string s;
+    for (int x : p) s += x ? '1' : '0';
+    return s;
+}
+std::string corrige(std::string d, const std::string& codigo) {
+    const std::string h = hamming(d);
+    if (h[0] == codigo[0]) return d;
+    std::size_t pos = 0;
+    for (std::size_t i = 1; i < 4; ++i) pos = 2 * pos + (h[i] != codigo[i]);
+    d[pos] = d[pos] == '0' ? '1' : '0';
+    return d;
+}
+
+// Ventana fija W por `enlaces` enlaces de 1 paquete/s (D, 8.3.1): RTT de cada paquete.
+std::vector<int> rtt_ventana(int w, int enlaces, int total) {
+    std::vector<int> ack, rtt;
+    int libre = 0;
+    for (int i = 0; i < total; ++i) {
+        const int envio = i < w ? 0 : ack[static_cast<std::size_t>(i - w)];
+        libre = std::max(libre, envio) + 1;                          // sale del cuello de botella
+        ack.push_back(libre + enlaces - 1);
+        rtt.push_back(ack.back() - envio);
+    }
+    return rtt;
+}
+
 int main() {
     // Codificación.
     const std::string bits = "0010111101";
@@ -261,6 +292,35 @@ int main() {
     assert(suma_internet(recibido) != 0);
     --recibido[2];                                                   // dos errores que se compensan
     assert(suma_internet(recibido) == 0);
+
+    // Suma en complemento a uno: orden de bytes, resto módulo 2^16 - 1 y acarreo diferido.
+    for (int prueba = 0; prueba < 1000; ++prueba) {
+        std::mt19937 g(static_cast<unsigned>(prueba));
+        std::vector<std::uint16_t> a, b;
+        std::uint32_t total = 0;
+        for (int i = 0; i < 50; ++i) {
+            const auto x = static_cast<std::uint16_t>(g());
+            a.push_back(x);
+            b.push_back(static_cast<std::uint16_t>(x << 8 | x >> 8));
+            total += x;
+        }
+        const unsigned s = 0xFFFFU - suma_internet(a), t = 0xFFFFU - suma_internet(b);
+        assert(t == ((s << 8U | s >> 8U) & 0xFFFFU) && s % 0xFFFFU == total % 0xFFFFU && s != 0);
+        std::uint32_t plegada = (total >> 16U) + (total & 0xFFFFU);
+        plegada = (plegada >> 16U) + (plegada & 0xFFFFU);
+        assert(plegada == s);
+    }
+
+    // Hamming: se corrige cualquier bit de datos dañado.
+    assert(hamming("10110010") == "0111" && corrige("10111010", "0111") == "10110010");
+    for (unsigned v = 0; v < 256; ++v)
+        for (std::size_t i = 0; i < 8; ++i) {
+            const auto d = binario(v, 8);
+            auto malo = d;
+            malo[i] = malo[i] == '0' ? '1' : '0';
+            assert(corrige(malo, hamming(d)) == d);
+        }
+    assert(resto("100110111100000", "1011") == "101");               // CRC de D, 7.4.1
 
     // CRC del ejemplo y detección exhaustiva en una trama de 11 bits.
     const std::string c3 = "1101";
@@ -327,6 +387,22 @@ int main() {
     const auto bloqueo = ventana(10, callado, ultimo_ack);
     assert(!bloqueo.termina && bloqueo.entregado == hasta(10));
     assert(ventana(10, {.sws = 4, .rws = 4, .n = 8}, ultimo_ack).termina);
+
+    // Ventana fija: RTT = max(RTT0, W/B); con W = 6, el séptimo paquete tarda 6 s.
+    for (int w = 1; w <= 12; ++w) {
+        const auto r = rtt_ventana(w, 4, 200);
+        assert(r.back() == std::max(4, w));
+    }
+    assert(rtt_ventana(6, 4, 7).back() == 6 && rtt_ventana(4, 4, 4).back() == 7);
+
+    // Aloha: máximo de G exp(-2G) en 1/2, y aprovechamiento de la Ethernet clásica.
+    const auto aloha = [](double g) { return g * std::exp(-2 * g); };
+    for (int i = 0; i <= 300; ++i) assert(aloha(i / 100.0) <= aloha(0.5));
+    const double e = std::exp(1.0);
+    assert(std::abs(aloha(0.5) - 1 / (2 * e)) < 1e-12);
+    const auto util = [e](double bytes) { return bytes / 64 / (bytes / 64 + 2 * e - 1); };
+    assert(std::lround(100 * util(128)) == 31 && std::lround(100 * util(512)) == 64);
+    assert(std::lround(100 * util(1500)) == 84);                     // el libro: 80
 
     // Ethernet.
     assert(std::abs(51.2e-6 * 10e6 - 512) < 1e-6 && (14 + 46 + 4) * 8 == 512);
