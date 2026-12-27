@@ -8,6 +8,8 @@ si el programa termina con código 0, todas las comprobaciones se han superado.
 | `cap01_fundamentos.cpp` | Capítulo 1: fundamentos (rendimiento, multiplexación, congestión, encapsulación, jitter y sockets TCP) |
 | `cap02_enlaces.cpp` | Capítulo 2: enlaces directos (codificación, entramado, suma de Internet, CRC, código de Hamming, ventana deslizante y contienda en Ethernet) |
 | `cap03_conmutacion.cpp` | Capítulo 3: conmutación (circuitos virtuales, encaminamiento desde el origen, conmutadores que aprenden, árbol de expansión y etiquetas VLAN) |
+| `cap04_ip.cpp` | Capítulo 4: IP (prefijos y tabla de reenvío, subredes, cabecera IPv4, fragmentación, ARP, DHCP, NAT, túneles e IPv6) |
+| `cap05_encaminamiento.cpp` | Capítulo 5: encaminamiento (vector de distancias, estado de enlace, agregación por proveedor y BGP) |
 
 `cap01_fundamentos.cpp` abre una conexión TCP en la propia máquina (127.0.0.1), en un puerto libre que elige el sistema.
 
