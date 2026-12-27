@@ -1,7 +1,7 @@
 # Resúmenes académicos
 
-Resúmenes de materia en español, en formato de libro (matemáticas, computación, economía, finanzas, neurociencia y
-física), y algunos trabajos propios.
+Resúmenes de materia en español, en formato de libro (matemáticas, computación, economía, finanzas, neurociencia, física y
+filosofía), y algunos trabajos propios.
 
 Los resúmenes de los cursos de la Universidad de Costa Rica están en
 [resumenes_ucr](https://github.com/the-lebesgue-measure/resumenes_ucr), y el Antiguo y el Nuevo Testamento, en
@@ -21,7 +21,9 @@ resumenes_academicos/
     ├── computacion/         │
     ├── economia/            │ Resúmenes de materia en formato de libro,
     ├── finanzas/            │ uno por carpeta: <materia>/resumen_<materia>.pdf
-    └── neurociencia/        ┘
+    ├── neurociencia/        │
+    ├── fisica/              │
+    └── filosofia/           ┘
 ```
 
 ## Trabajos propios
@@ -33,8 +35,8 @@ resumenes_academicos/
 
 ## Resúmenes de materia
 
-**Todos los resúmenes de esta sección (matemáticas, computación, economía, finanzas, neurociencia y física) fueron
-hechos con IA (Claude, de Anthropic).**
+**Todos los resúmenes de esta sección (matemáticas, computación, economía, finanzas, neurociencia, física y
+filosofía) fueron hechos con IA (Claude, de Anthropic).**
 
 Cada resumen combina dos o más libros de referencia en un solo documento. Las definiciones, teoremas,
 proposiciones y modelos aparecen en recuadros, con las fórmulas principales destacadas, y cada recuadro indica el
@@ -58,6 +60,7 @@ Ordenadas de menor a mayor dificultad.
 | [Geometría euclidiana y proyectiva](Otros/matematicas/geometria_euclidiana_proyectiva/resumen_geometria_euclidiana_proyectiva.pdf) | Baragar · Petrunin · Goldman | 110 | Sí |
 | [Ecuaciones diferenciales ordinarias](Otros/matematicas/ecuaciones_diferenciales_ordinarias/resumen_ecuaciones_diferenciales_ordinarias.pdf) | Arnold · Teschl · Kuehn | 131 | Sí |
 | [Teoría de grafos](Otros/matematicas/teoria_grafos/resumen_teoria_grafos.pdf) | Diestel · Sudakov · Nachmias | 138 | Sí |
+| [Ciencia de redes](Otros/matematicas/ciencia_redes/resumen_ciencia_redes.pdf) | Barabási · Easley–Kleinberg · Newman | 148 | Parcial |
 | [Optimización convexa](Otros/matematicas/optimizacion_convexa/resumen_optimizacion_convexa.pdf) | Boyd–Vandenberghe · Bubeck · Güler | 114 | Sí |
 | [Análisis complejo](Otros/matematicas/analisis_complejo/resumen_analisis_complejo.pdf) | Stein–Shakarchi · Beck et al. · McMullen | 118 | Sí |
 | [Álgebra abstracta](Otros/matematicas/algebra_abstracta/resumen_algebra_abstracta.pdf) | Lovett · Lang · Ford | 160 | Sí |
@@ -97,6 +100,7 @@ Ordenadas de menor a mayor dificultad.
 | [Criptografía](Otros/computacion/criptografia/resumen_criptografia.pdf) | Boneh–Shoup · Goldwasser–Bellare · Barak | 164 | Sí |
 | [Inteligencia artificial](Otros/computacion/inteligencia_artificial/resumen_inteligencia_artificial.pdf) | Prince · Zhang et al. · Aggarwal · Murphy | 249 | Sí |
 | [Estructuras de la inteligencia artificial](Otros/computacion/estructuras_ia/resumen_estructuras_ia.pdf) | Prince · Bronstein et al. · Zhang et al. · Murphy · Roberts–Yaida · Sutton–Barto · Bertsekas · Jurafsky–Martin · Zong et al. · Chen–Takamura · Schulz–Bauckhage · Bach | 54 | Sí |
+| [Redes de computadoras](Otros/computacion/redes/resumen_redes.pdf) | Peterson–Davie · Dordal | 37 | En curso (capítulos 1 a 3 de 12) |
 
 ### Economía y finanzas
 
@@ -125,6 +129,18 @@ libros apoyan cada resultado.
 | [Mecánica clásica](Otros/fisica/mecanica_clasica/resumen_mecanica_clasica.pdf) | Seri · Tong · Wunsch · Usher · Chenciner · Pöschel | 74 | Sí |
 | [Mecánica cuántica](Otros/matematicas/mecanica_cuantica/resumen_mecanica_cuantica.pdf) | Hall · Tong · Landsman | 172 | Sí |
 | [Teoría cuántica de campos](Otros/fisica/teoria_cuantica_campos/resumen_teoria_cuantica_campos.pdf) | Tong · van Baal · Aitchison–Hey | 77 | Sí |
+| [Cosmología](Otros/fisica/cosmologia/resumen_cosmologia.pdf) | Tong · Baumann · Wright · Fraknoi–Morrison–Wolff · Laine–Procacci | 144 | Parcial (deducciones) |
+| [Electromagnetismo](Otros/fisica/electromagnetismo/resumen_electromagnetismo.pdf) | Tong · Likharev · Feynman–Leighton–Sands | 15 | En curso (capítulos 1 y 2 de 12) |
+| [Mecánica estadística y termodinámica](Otros/fisica/mecanica_estadistica/resumen_mecanica_estadistica.pdf) | Tong · Arovas · Wilde · Planck | 24 | En curso (capítulos 1 y 2 de 12) |
+
+### Filosofía
+
+| Materia | Obras | Págs. | Estado |
+|---|---|--:|:-:|
+| [Ética y filosofía política](Otros/filosofia/etica_filosofia_politica/resumen_etica_filosofia_politica.pdf) | Aristóteles, *Ética a Nicómaco* (salvo el libro IV) · Kant, *Fundamentación de la metafísica de las costumbres* · Mill, *El utilitarismo* · Moore, *Principia Ethica* (selección) · Cohen, Sen y Nussbaum, en *The Quality of Life* (selección) · Rawls, Nozick y MacIntyre (por artículos de enciclopedia) | 62 | Completo |
+
+En filosofía no hay demostraciones: cada tesis se presenta con sus argumentos, de las premisas a la conclusión, y con
+las objeciones y respuestas que da la obra.
 
 ## Funcionamiento
 
@@ -151,7 +167,7 @@ Los commits siguen [Conventional Commits](https://www.conventionalcommits.org/es
 
 | Contenido | Elaboración |
 |---|---|
-| `Otros/matematicas/`, `Otros/computacion/`, `Otros/economia/`, `Otros/finanzas/`, `Otros/neurociencia/` y `Otros/fisica/` (todos los resúmenes) | Hecho con IA (Claude) |
+| `Otros/matematicas/`, `Otros/computacion/`, `Otros/economia/`, `Otros/finanzas/`, `Otros/neurociencia/`, `Otros/fisica/` y `Otros/filosofia/` (todos los resúmenes) | Hecho con IA (Claude) |
 | `Otros/propios/`: Cálculo fraccionario e Integración | Propio |
 
 Cada carpeta de materia de `Otros/` incluye un README que lo indica. No todos los commits de estos resúmenes registran
