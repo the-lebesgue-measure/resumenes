@@ -1,7 +1,7 @@
 # Resúmenes académicos
 
-Resúmenes de materia en español, en formato de libro (matemáticas, computación, economía, finanzas, neurociencia, física y
-filosofía).
+Resúmenes de materia en español, en formato de libro (matemáticas, computación, economía, finanzas, neurociencia, física,
+química, biología, filosofía y derecho).
 
 Los resúmenes de los cursos de la Universidad de Costa Rica están en
 [resumenes_ucr](https://github.com/the-lebesgue-measure/resumenes_ucr), y el Antiguo y el Nuevo Testamento, en
@@ -20,13 +20,16 @@ resumenes_academicos/
 ├── finanzas/            │ Resúmenes de materia en formato de libro,
 ├── neurociencia/        │ uno por carpeta: <materia>/resumen_<materia>.pdf
 ├── fisica/              │
-└── filosofia/           ┘
+├── quimica/             │
+├── biologia/            │
+├── filosofia/           │
+└── derecho/             ┘
 ```
 
 ## Resúmenes de materia
 
-**Todos los resúmenes de esta sección (matemáticas, computación, economía, finanzas, neurociencia, física y
-filosofía) fueron hechos con IA (Claude, de Anthropic).**
+**Todos los resúmenes de esta sección (matemáticas, computación, economía, finanzas, neurociencia, física,
+química, biología, filosofía y derecho) fueron hechos con IA (Claude, de Anthropic).**
 
 Cada resumen combina dos o más libros de referencia en un solo documento. Las definiciones, teoremas,
 proposiciones y modelos aparecen en recuadros, con las fórmulas principales destacadas, y cada recuadro indica el
@@ -90,7 +93,7 @@ Ordenadas de menor a mayor dificultad.
 | [Criptografía](computacion/criptografia/resumen_criptografia.pdf) | Boneh–Shoup · Goldwasser–Bellare · Barak | 164 | Sí |
 | [Inteligencia artificial](computacion/inteligencia_artificial/resumen_inteligencia_artificial.pdf) | Prince · Zhang et al. · Aggarwal · Murphy | 249 | Sí |
 | [Estructuras de la inteligencia artificial](computacion/estructuras_ia/resumen_estructuras_ia.pdf) | Prince · Bronstein et al. · Zhang et al. · Murphy · Roberts–Yaida · Sutton–Barto · Bertsekas · Jurafsky–Martin · Zong et al. · Chen–Takamura · Schulz–Bauckhage · Bach | 54 | Sí |
-| [Redes de computadoras](computacion/redes/resumen_redes.pdf) | Peterson–Davie · Dordal | 66 | En curso (capítulos 1 a 5 de 12) |
+| [Redes de computadoras](computacion/redes/resumen_redes.pdf) | Peterson–Davie · Dordal | 155 | Sí |
 
 ### Economía y finanzas
 
@@ -120,8 +123,20 @@ libros apoyan cada resultado.
 | [Mecánica cuántica](matematicas/mecanica_cuantica/resumen_mecanica_cuantica.pdf) | Hall · Tong · Landsman | 172 | Sí |
 | [Teoría cuántica de campos](fisica/teoria_cuantica_campos/resumen_teoria_cuantica_campos.pdf) | Tong · van Baal · Aitchison–Hey | 77 | Sí |
 | [Cosmología](fisica/cosmologia/resumen_cosmologia.pdf) | Tong · Baumann · Wright · Fraknoi–Morrison–Wolff · Laine–Procacci | 147 | Parcial (deducciones) |
-| [Electromagnetismo](fisica/electromagnetismo/resumen_electromagnetismo.pdf) | Tong · Likharev · Feynman–Leighton–Sands | 58 | En curso (capítulos 1 a 8 de 12) |
-| [Mecánica estadística y termodinámica](fisica/mecanica_estadistica/resumen_mecanica_estadistica.pdf) | Tong · Arovas · Wilde · Planck · Gibbs · Baxter | 70 | En curso (capítulos 1 a 6 de 12) |
+| [Electromagnetismo](fisica/electromagnetismo/resumen_electromagnetismo.pdf) | Tong · Likharev · Feynman–Leighton–Sands · Hehl–Obukhov–Rubilar · Wheeler–Feynman · Hartenstein–Hubert · Lazarovici | 81 | Sí |
+| [Mecánica estadística y termodinámica](fisica/mecanica_estadistica/resumen_mecanica_estadistica.pdf) | Tong · Arovas · Wilde · Planck · Gibbs · Baxter · Duminil-Copin · Sethna · Jaynes · Goldstein et al. | 132 | Sí |
+
+### Química
+
+| Materia | Libros | Págs. | Demostraciones |
+|---|---|--:|:-:|
+| [Química: de los átomos a las reacciones](quimica/quimica_general/resumen_quimica_general.pdf) | Averill–Eldredge · Flowers et al. · McMurry · Soderberg I y II · Boyd | 84 | Parcial |
+
+### Biología
+
+| Materia | Libros | Págs. | Demostraciones |
+|---|---|--:|:-:|
+| [Microbiología y epidemiología](biologia/microbiologia_epidemiologia/resumen_microbiologia_epidemiologia.pdf) | Parker et al. · Török–Moran–Cooke · Vaughan–Victora–Chowdhury · Leyland–Groenewegen · Hernán–Robins · Chasnov · otros | 108 | Parcial (modelos) |
 
 ### Filosofía
 
@@ -129,9 +144,23 @@ libros apoyan cada resultado.
 |---|---|--:|:-:|
 | [Ética y filosofía política](filosofia/etica_filosofia_politica/resumen_etica_filosofia_politica.pdf) | Aristóteles, *Ética a Nicómaco* (salvo el libro IV) · Kant, *Fundamentación de la metafísica de las costumbres* · Mill, *El utilitarismo* · Moore, *Principia Ethica* (selección) · Cohen, Sen y Nussbaum, en *The Quality of Life* (selección) · Rawls, Nozick y MacIntyre (por artículos de enciclopedia) | 62 | Completo |
 | [Filosofía de la mente y conciencia](filosofia/filosofia_mente/resumen_filosofia_mente.pdf) | Descartes y Hobbes · James · Lau · Block · Chalmers · Papineau · Frankish · Dennett · Goff · Salazar (ed.) | 50 | Completo |
+| [Teoría del conocimiento](filosofia/teoria_conocimiento/resumen_teoria_conocimiento.pdf) | Descartes · Hume · Kant · Russell · Wittgenstein · Poincaré · Gettier (casi todos en parte) · Platón, Popper, Kuhn y Quine (a través de otros autores) | 74 | Completo |
 
 En filosofía no hay demostraciones: cada tesis se presenta con sus argumentos, de las premisas a la conclusión, y con
 las objeciones y respuestas que da la obra.
+
+### Derecho
+
+| Materia | Fuentes | Págs. | Estado |
+|---|---|--:|:-:|
+| [Teoría del derecho](derecho/teoria_derecho/resumen_teoria_derecho.pdf) | Tomás de Aquino · Austin · Holmes · Kelsen · Hart · Fuller · Dworkin · Raz · Kennedy · Alexy · Finnis | 58 | Completo |
+| [Derecho constitucional y derechos humanos](derecho/derecho_constitucional/resumen_derecho_constitucional.pdf) | Constitución Política · Ley de la Jurisdicción Constitucional · Convención Americana · sentencias · Kelsen · Waldron · Hamilton · otros | 48 | Completo |
+| [Derecho penal: teoría del delito](derecho/derecho_penal/resumen_derecho_penal.pdf) | Código Penal · Roxin · Jakobs · Zaffaroni · Beccaria · Arce Arias · Hurtado Pozo · otros | 49 | Completo |
+| [Obligaciones y contratos](derecho/obligaciones_contratos/resumen_obligaciones_contratos.pdf) | Código Civil · Código de Comercio · Ley 7472 · Ataz López · Pérez Vargas · Markovits–Atiq · otros | 48 | Completo |
+| [Derecho de seguros y financiero](derecho/derecho_seguros_financiero/resumen_derecho_seguros_financiero.pdf) | Leyes 8956, 8653, 7732, 7558, 7472, 9816 y 7786 · reglamentos SUGESE · Marano (ed.) · otros | 79 | Completo |
+
+Los textos legales son de Costa Rica, en la versión vigente el 27 de diciembre de 2026. Es material de estudio, no
+asesoría legal.
 
 ## Funcionamiento
 
@@ -158,7 +187,7 @@ Los commits siguen [Conventional Commits](https://www.conventionalcommits.org/es
 
 | Contenido | Elaboración |
 |---|---|
-| `matematicas/`, `computacion/`, `economia/`, `finanzas/`, `neurociencia/`, `fisica/` y `filosofia/` (todos los resúmenes) | Hecho con IA (Claude) |
+| `matematicas/`, `computacion/`, `economia/`, `finanzas/`, `neurociencia/`, `fisica/`, `quimica/`, `biologia/`, `filosofia/` y `derecho/` (todos los resúmenes) | Hecho con IA (Claude) |
 
 Cada carpeta de materia incluye un README que lo indica. No todos los commits de estos resúmenes registran
 a Claude (Anthropic) como coautor; la referencia es esta tabla.
