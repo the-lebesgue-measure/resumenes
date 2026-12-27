@@ -1,8 +1,11 @@
-# Resúmenes
+# Resúmenes académicos
 
-El repositorio reúne tres grupos de documentos en LaTeX: los resúmenes de los cursos de la Universidad de
-Costa Rica (UCR), los trabajos propios y una serie de resúmenes de materia en formato de libro
-(matemáticas, computación, economía, finanzas, neurociencia, física y filosofía).
+Resúmenes de materia en español, en formato de libro (matemáticas, computación, economía, finanzas, neurociencia, física y
+filosofía), y algunos trabajos propios.
+
+Los resúmenes de los cursos de la Universidad de Costa Rica están en
+[resumenes_ucr](https://github.com/the-lebesgue-measure/resumenes_ucr), y el Antiguo y el Nuevo Testamento, en
+[estudios_biblicos](https://github.com/the-lebesgue-measure/estudios_biblicos).
 
 Se publican únicamente los PDF compilados, las bibliografías (`.bib`) y los archivos README. Los fuentes
 `.tex` y los archivos auxiliares de LaTeX se mantienen en local y están excluidos mediante `.gitignore`.
@@ -10,13 +13,10 @@ Se publican únicamente los PDF compilados, las bibliografías (`.bib`) y los ar
 ## Organización
 
 ```
-resumenes/
-├── UCR/                     Resúmenes de los cursos de la UCR
-│   └── semestre_*/          Material de cada semestre (solo en local, no se publica)
+resumenes_academicos/
 └── Otros/
     ├── propios/             Trabajos propios
-    │   ├── matematicas/     Cálculo fraccionario, integración
-    │   └── biblia/          Antiguo y Nuevo Testamento
+    │   └── matematicas/     Cálculo fraccionario, integración
     ├── matematicas/         ┐
     ├── computacion/         │
     ├── economia/            │ Resúmenes de materia en formato de libro,
@@ -26,112 +26,12 @@ resumenes/
     └── filosofia/           ┘
 ```
 
-## Cursos de la UCR
-
-| Archivo | Contenido | Elaboración |
-|---|---|---|
-| [resumen_CA0203.pdf](UCR/resumen_CA0203.pdf) | Curso CA0203: Teoría del interés | Propio |
-| [resumen_CA0306.pdf](UCR/resumen_CA0306.pdf) | Curso CA0306: Contingencias de vida | Propio |
-| [resumen_CA0721_CA0821_CA0303.pdf](UCR/resumen_CA0721_CA0821_CA0303.pdf) | Cursos CA0721, CA0821 y CA0303: Probabilidad, Procesos estocásticos y Estadística actuarial I | Propio |
-| [resumen_CA0308.pdf](UCR/resumen_CA0308.pdf) | Curso CA0308: Valoración de instrumentos financieros I | Propio |
-| [resumen_CA0411.pdf](UCR/resumen_CA0411.pdf) | Curso CA0411: Análisis de datos I | **Hecho con IA (Claude)** |
-| [resumen_CA0413_CA0416.pdf](UCR/resumen_CA0413_CA0416.pdf) | Cursos CA0413 y CA0416: Seguros de no vida I y II | **Hecho con IA (Claude)** |
-| [resumen_CA0414.pdf](UCR/resumen_CA0414.pdf) | Curso CA0414: Modelos lineales y de sobrevivencia | **Hecho con IA (Claude)** |
-| [resumen_CA0415.pdf](UCR/resumen_CA0415.pdf) | Curso CA0415: Series de tiempo | **Hecho con IA (Claude)** |
-| [resumen_MA0501.pdf](UCR/resumen_MA0501.pdf) | Curso MA0501: Análisis numérico I | Propio |
-
-Los resúmenes de CA0411, CA0413–CA0416, CA0414 y CA0415 siguen el temario de la carta al estudiante de cada curso y
-el formato de los resúmenes de materia: combinan varios libros, indican la fuente de cada enunciado e incluyen las
-demostraciones. Su bibliografía está en `UCR/<sigla>/referencias.bib`.
-
 ## Trabajos propios
 
 | Tema | Archivo | Elaboración |
 |---|---|---|
 | Cálculo fraccionario | [calculofracionario.pdf](Otros/propios/matematicas/calculofracionario.pdf) | Propio |
 | Integración | [integracion.pdf](Otros/propios/matematicas/integracion.pdf) | Propio |
-| Antiguo Testamento completo (los 39 libros en un tomo) | [AntiguoTestamento.pdf](Otros/propios/biblia/Antiguo%20Testamento/AntiguoTestamento.pdf) | Propio |
-| Génesis | [Genesis.pdf](Otros/propios/biblia/Antiguo%20Testamento/Genesis.pdf) | Propio |
-| Éxodo | [Exodo.pdf](Otros/propios/biblia/Antiguo%20Testamento/Exodo.pdf) | Propio |
-| Levítico | [Levitico.pdf](Otros/propios/biblia/Antiguo%20Testamento/Levitico.pdf) | Propio |
-| Números | [Numeros.pdf](Otros/propios/biblia/Antiguo%20Testamento/Numeros.pdf) | Propio |
-| Deuteronomio | [Deuteronomio.pdf](Otros/propios/biblia/Antiguo%20Testamento/Deuteronomio.pdf) | Propio |
-| Josué | [Josue.pdf](Otros/propios/biblia/Antiguo%20Testamento/Josue.pdf) | Propio |
-| Jueces | [Jueces.pdf](Otros/propios/biblia/Antiguo%20Testamento/Jueces.pdf) | Propio |
-| Rut | [Rut.pdf](Otros/propios/biblia/Antiguo%20Testamento/Rut.pdf) | Propio |
-| 1 Samuel | [1Samuel.pdf](Otros/propios/biblia/Antiguo%20Testamento/1Samuel.pdf) | Propio |
-| 2 Samuel | [2Samuel.pdf](Otros/propios/biblia/Antiguo%20Testamento/2Samuel.pdf) | Propio |
-| 1 Reyes | [1Reyes.pdf](Otros/propios/biblia/Antiguo%20Testamento/1Reyes.pdf) | Propio |
-| 2 Reyes | [2Reyes.pdf](Otros/propios/biblia/Antiguo%20Testamento/2Reyes.pdf) | Propio |
-| 1 Crónicas | [1Cronicas.pdf](Otros/propios/biblia/Antiguo%20Testamento/1Cronicas.pdf) | Propio |
-| 2 Crónicas | [2Cronicas.pdf](Otros/propios/biblia/Antiguo%20Testamento/2Cronicas.pdf) | Propio |
-| Esdras | [Esdras.pdf](Otros/propios/biblia/Antiguo%20Testamento/Esdras.pdf) | Propio |
-| Nehemías | [Nehemias.pdf](Otros/propios/biblia/Antiguo%20Testamento/Nehemias.pdf) | Propio |
-| Ester | [Ester.pdf](Otros/propios/biblia/Antiguo%20Testamento/Ester.pdf) | Propio |
-| Job | [Job.pdf](Otros/propios/biblia/Antiguo%20Testamento/Job.pdf) | Propio |
-| Salmos | [Salmos.pdf](Otros/propios/biblia/Antiguo%20Testamento/Salmos.pdf) | Propio |
-| Proverbios | [Proverbios.pdf](Otros/propios/biblia/Antiguo%20Testamento/Proverbios.pdf) | Propio |
-| Eclesiastés | [Eclesiastes.pdf](Otros/propios/biblia/Antiguo%20Testamento/Eclesiastes.pdf) | Propio |
-| Cantares | [Cantares.pdf](Otros/propios/biblia/Antiguo%20Testamento/Cantares.pdf) | Propio |
-| Isaías | [Isaias.pdf](Otros/propios/biblia/Antiguo%20Testamento/Isaias.pdf) | Propio |
-| Jeremías | [Jeremias.pdf](Otros/propios/biblia/Antiguo%20Testamento/Jeremias.pdf) | Propio |
-| Lamentaciones | [Lamentaciones.pdf](Otros/propios/biblia/Antiguo%20Testamento/Lamentaciones.pdf) | Propio |
-| Ezequiel | [Ezequiel.pdf](Otros/propios/biblia/Antiguo%20Testamento/Ezequiel.pdf) | Propio |
-| Daniel | [Daniel.pdf](Otros/propios/biblia/Antiguo%20Testamento/Daniel.pdf) | Propio |
-| Oseas | [Oseas.pdf](Otros/propios/biblia/Antiguo%20Testamento/Oseas.pdf) | Propio |
-| Joel | [Joel.pdf](Otros/propios/biblia/Antiguo%20Testamento/Joel.pdf) | Propio |
-| Amós | [Amos.pdf](Otros/propios/biblia/Antiguo%20Testamento/Amos.pdf) | Propio |
-| Abdías | [Abdias.pdf](Otros/propios/biblia/Antiguo%20Testamento/Abdias.pdf) | Propio |
-| Jonás | [Jonas.pdf](Otros/propios/biblia/Antiguo%20Testamento/Jonas.pdf) | Propio |
-| Miqueas | [Miqueas.pdf](Otros/propios/biblia/Antiguo%20Testamento/Miqueas.pdf) | Propio |
-| Nahúm | [Nahum.pdf](Otros/propios/biblia/Antiguo%20Testamento/Nahum.pdf) | Propio |
-| Habacuc | [Habacuc.pdf](Otros/propios/biblia/Antiguo%20Testamento/Habacuc.pdf) | Propio |
-| Sofonías | [Sofonias.pdf](Otros/propios/biblia/Antiguo%20Testamento/Sofonias.pdf) | Propio |
-| Hageo | [Hageo.pdf](Otros/propios/biblia/Antiguo%20Testamento/Hageo.pdf) | Propio |
-| Zacarías | [Zacarias.pdf](Otros/propios/biblia/Antiguo%20Testamento/Zacarias.pdf) | Propio |
-| Malaquías | [Malaquias.pdf](Otros/propios/biblia/Antiguo%20Testamento/Malaquias.pdf) | Propio |
-| Nuevo Testamento completo (los 27 libros en un tomo) | [NuevoTestamento.pdf](Otros/propios/biblia/Nuevo%20Testamento/NuevoTestamento.pdf) | Propio |
-| Mateo | [Mateo.pdf](Otros/propios/biblia/Nuevo%20Testamento/Mateo.pdf) | Propio |
-| Marcos | [Marcos.pdf](Otros/propios/biblia/Nuevo%20Testamento/Marcos.pdf) | Propio |
-| Lucas | [Lucas.pdf](Otros/propios/biblia/Nuevo%20Testamento/Lucas.pdf) | Propio |
-| Juan | [Juan.pdf](Otros/propios/biblia/Nuevo%20Testamento/Juan.pdf) | Propio |
-| Hechos de los Apóstoles | [Hechos.pdf](Otros/propios/biblia/Nuevo%20Testamento/Hechos.pdf) | Propio |
-| Romanos | [Romanos.pdf](Otros/propios/biblia/Nuevo%20Testamento/Romanos.pdf) | Propio |
-| 1 Corintios | [1Corintios.pdf](Otros/propios/biblia/Nuevo%20Testamento/1Corintios.pdf) | Propio |
-| 2 Corintios | [2Corintios.pdf](Otros/propios/biblia/Nuevo%20Testamento/2Corintios.pdf) | Propio |
-| Gálatas | [Galatas.pdf](Otros/propios/biblia/Nuevo%20Testamento/Galatas.pdf) | Propio |
-| Efesios | [Efesios.pdf](Otros/propios/biblia/Nuevo%20Testamento/Efesios.pdf) | Propio |
-| Filipenses | [Filipenses.pdf](Otros/propios/biblia/Nuevo%20Testamento/Filipenses.pdf) | Propio |
-| Colosenses | [Colosenses.pdf](Otros/propios/biblia/Nuevo%20Testamento/Colosenses.pdf) | Propio |
-| 1 Tesalonicenses | [1Tesalonicenses.pdf](Otros/propios/biblia/Nuevo%20Testamento/1Tesalonicenses.pdf) | Propio |
-| 2 Tesalonicenses | [2Tesalonicenses.pdf](Otros/propios/biblia/Nuevo%20Testamento/2Tesalonicenses.pdf) | Propio |
-| 1 Timoteo | [1Timoteo.pdf](Otros/propios/biblia/Nuevo%20Testamento/1Timoteo.pdf) | Propio |
-| 2 Timoteo | [2Timoteo.pdf](Otros/propios/biblia/Nuevo%20Testamento/2Timoteo.pdf) | Propio |
-| Tito | [Tito.pdf](Otros/propios/biblia/Nuevo%20Testamento/Tito.pdf) | Propio |
-| Filemón | [Filemon.pdf](Otros/propios/biblia/Nuevo%20Testamento/Filemon.pdf) | Propio |
-| Hebreos | [Hebreos.pdf](Otros/propios/biblia/Nuevo%20Testamento/Hebreos.pdf) | Propio |
-| Santiago | [Santiago.pdf](Otros/propios/biblia/Nuevo%20Testamento/Santiago.pdf) | Propio |
-| 1 Pedro | [1Pedro.pdf](Otros/propios/biblia/Nuevo%20Testamento/1Pedro.pdf) | Propio |
-| 2 Pedro | [2Pedro.pdf](Otros/propios/biblia/Nuevo%20Testamento/2Pedro.pdf) | Propio |
-| 1 Juan | [1Juan.pdf](Otros/propios/biblia/Nuevo%20Testamento/1Juan.pdf) | Propio |
-| 2 Juan | [2Juan.pdf](Otros/propios/biblia/Nuevo%20Testamento/2Juan.pdf) | Propio |
-| 3 Juan | [3Juan.pdf](Otros/propios/biblia/Nuevo%20Testamento/3Juan.pdf) | Propio |
-| Judas | [Judas.pdf](Otros/propios/biblia/Nuevo%20Testamento/Judas.pdf) | Propio |
-| Apocalipsis | [Apocalipsis.pdf](Otros/propios/biblia/Nuevo%20Testamento/Apocalipsis.pdf) | Propio |
-
-Los libros del Antiguo Testamento usan el texto en español de la Reina-Valera 1909 (dominio público) y el texto hebreo
-del Códice de Leningrado (WLC) de [Open Scriptures Hebrew Bible](https://github.com/openscriptures/morphhb) (CC BY 4.0).
-
-Los libros del Nuevo Testamento usan el texto en español de la Reina-Valera 1909 (dominio público) y el texto griego
-SBLGNT (© 2010 Society of Biblical Literature y Logos Bible Software).
-
-**Aviso:** en los libros del Nuevo Testamento, el texto de estas fuentes se copió y pegó en LaTeX con IA (Claude, de
-Anthropic). En Mateo, esto se aplica solo al texto en español. En los demás libros, los títulos y las traducciones
-palabra por palabra también se generaron con Claude, salvo en el capítulo 1 de Marcos.
-
-En los libros del Antiguo Testamento, el texto de las fuentes también se pegó en LaTeX con Claude, y los títulos y las
-traducciones palabra por palabra se generaron con Claude, salvo en los capítulos 1 a 10 de Génesis. Estas traducciones
-solo se revisaron por muestreo.
 
 ## Resúmenes de materia
 
@@ -247,8 +147,8 @@ las objeciones y respuestas que da la obra.
 1. **Redacción.** Cada resumen se escribe en LaTeX: un archivo principal `resumen_<materia>.tex` y un archivo por
    capítulo en `capitulos/`, todos con una plantilla común en formato de libro.
 2. **Compilación.** Se compila con LuaLaTeX y Biber, y se verifica que no queden errores.
-3. **Publicación.** Solo se publican los archivos de lectura: el PDF y la bibliografía. Los `.tex`, los archivos
-   auxiliares de LaTeX y el material de semestre (`UCR/semestre_*`) permanecen en local.
+3. **Publicación.** Solo se publican los archivos de lectura: el PDF y la bibliografía. Los `.tex` y los archivos
+   auxiliares de LaTeX permanecen en local.
 4. **Actualización.** Cuando se añaden las demostraciones a un resumen, se vuelve a compilar y se publica el PDF
    nuevo, junto con la actualización de este README.
 
@@ -268,9 +168,7 @@ Los commits siguen [Conventional Commits](https://www.conventionalcommits.org/es
 | Contenido | Elaboración |
 |---|---|
 | `Otros/matematicas/`, `Otros/computacion/`, `Otros/economia/`, `Otros/finanzas/`, `Otros/neurociencia/`, `Otros/fisica/` y `Otros/filosofia/` (todos los resúmenes) | Hecho con IA (Claude) |
-| `UCR/`: CA0411, CA0413–CA0416, CA0414 y CA0415 | Hecho con IA (Claude) |
-| `UCR/`: CA0203, CA0306, CA0308, CA0721–CA0821–CA0303 y MA0501 | Propio |
-| `Otros/propios/`: Integración, Antiguo Testamento y Nuevo Testamento | Propio (en el Antiguo y el Nuevo Testamento, texto de las fuentes pegado con Claude; títulos y traducciones palabra por palabra generados con Claude, salvo en Génesis 1–10, Mateo y Marcos 1) |
+| `Otros/propios/`: Cálculo fraccionario e Integración | Propio |
 
 Cada carpeta de materia de `Otros/` incluye un README que lo indica. No todos los commits de estos resúmenes registran
 a Claude (Anthropic) como coautor; la referencia es esta tabla.
