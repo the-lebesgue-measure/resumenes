@@ -98,7 +98,7 @@ Ordenadas de menor a mayor dificultad.
 | [Criptografía](computacion/criptografia/resumen_criptografia.pdf) | Boneh–Shoup · Goldwasser–Bellare · Barak | 164 | Sí |
 | [Inteligencia artificial](computacion/inteligencia_artificial/resumen_inteligencia_artificial.pdf) | Prince · Zhang et al. · Aggarwal · Murphy | 249 | Sí |
 | [Estructuras de la inteligencia artificial](computacion/estructuras_ia/resumen_estructuras_ia.pdf) | Prince · Bronstein et al. · Zhang et al. · Murphy · Roberts–Yaida · Sutton–Barto · Bertsekas · Jurafsky–Martin · Zong et al. · Chen–Takamura · Schulz–Bauckhage · Bach | 54 | Sí |
-| [Redes de computadoras](computacion/redes/resumen_redes.pdf) | Peterson–Davie · Dordal | 37 | En curso (capítulos 1 a 3 de 12) |
+| [Redes de computadoras](computacion/redes/resumen_redes.pdf) | Peterson–Davie · Dordal | 66 | En curso (capítulos 1 a 5 de 12) |
 
 ### Economía y finanzas
 
@@ -128,14 +128,15 @@ libros apoyan cada resultado.
 | [Mecánica cuántica](matematicas/mecanica_cuantica/resumen_mecanica_cuantica.pdf) | Hall · Tong · Landsman | 172 | Sí |
 | [Teoría cuántica de campos](fisica/teoria_cuantica_campos/resumen_teoria_cuantica_campos.pdf) | Tong · van Baal · Aitchison–Hey | 77 | Sí |
 | [Cosmología](fisica/cosmologia/resumen_cosmologia.pdf) | Tong · Baumann · Wright · Fraknoi–Morrison–Wolff · Laine–Procacci | 144 | Parcial (deducciones) |
-| [Electromagnetismo](fisica/electromagnetismo/resumen_electromagnetismo.pdf) | Tong · Likharev · Feynman–Leighton–Sands | 15 | En curso (capítulos 1 y 2 de 12) |
-| [Mecánica estadística y termodinámica](fisica/mecanica_estadistica/resumen_mecanica_estadistica.pdf) | Tong · Arovas · Wilde · Planck | 24 | En curso (capítulos 1 y 2 de 12) |
+| [Electromagnetismo](fisica/electromagnetismo/resumen_electromagnetismo.pdf) | Tong · Likharev · Feynman–Leighton–Sands | 58 | En curso (capítulos 1 a 8 de 12) |
+| [Mecánica estadística y termodinámica](fisica/mecanica_estadistica/resumen_mecanica_estadistica.pdf) | Tong · Arovas · Wilde · Planck · Gibbs · Baxter | 70 | En curso (capítulos 1 a 6 de 12) |
 
 ### Filosofía
 
 | Materia | Obras | Págs. | Estado |
 |---|---|--:|:-:|
 | [Ética y filosofía política](filosofia/etica_filosofia_politica/resumen_etica_filosofia_politica.pdf) | Aristóteles, *Ética a Nicómaco* (salvo el libro IV) · Kant, *Fundamentación de la metafísica de las costumbres* · Mill, *El utilitarismo* · Moore, *Principia Ethica* (selección) · Cohen, Sen y Nussbaum, en *The Quality of Life* (selección) · Rawls, Nozick y MacIntyre (por artículos de enciclopedia) | 62 | Completo |
+| [Filosofía de la mente y conciencia](filosofia/filosofia_mente/resumen_filosofia_mente.pdf) | Descartes y Hobbes · James · Lau · Block · Chalmers · Papineau · Frankish · Dennett · Goff · Salazar (ed.) | 50 | Completo |
 
 En filosofía no hay demostraciones: cada tesis se presenta con sus argumentos, de las premisas a la conclusión, y con
 las objeciones y respuestas que da la obra.
