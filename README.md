@@ -152,6 +152,11 @@ Un tomo breve por autor, con su vida, su sistema, sus argumentos y las objecione
 
 | Filósofo | Obras y fuentes | Págs. |
 |---|---|--:|
+| [Epicuro](filosofia/filosofos/epicuro/resumen_epicuro.pdf) | *Carta a Heródoto*, *Carta a Meneceo*, *Carta a Pítocles* (selección), *Máximas capitales* y *Sentencias vaticanas* · Lucrecio (selección) · Cicerón (selección) · Konstan · Luper | 27 |
+| [Marco Aurelio](filosofia/filosofos/marco_aurelio/resumen_marco_aurelio.pdf) | *Meditaciones* (selección amplia) · Kamtekar · Durand–Shogry–Baltzly | 22 |
+| [Agustín](filosofia/filosofos/agustin/resumen_agustin.pdf) | *El libre albedrío* · *Confesiones*, *La ciudad de Dios*, *La Trinidad*, *Enquiridión* y *La naturaleza del bien* (selección) · Tornau | 26 |
+| [Avicena](filosofia/filosofos/avicena/resumen_avicena.pdf) | *Autobiografía*, *El trono*, *La predestinación* y *La salvación* (en parte) · *Compendio sobre el alma* (en parte) · al-Ghazali, *La incoherencia de los filósofos* (en parte) · Lizzini · Gutas · McGinnis · otros | 25 |
+| [Tomás de Aquino](filosofia/filosofos/tomas_aquino/resumen_tomas_aquino.pdf) | *Suma de teología*, *Suma contra los gentiles* (libro I) y *La unidad del intelecto* (selección) · *El ente y la esencia* (un pasaje) · *Sobre la eternidad del mundo* · Pasnau · Finnis | 31 |
 | [Hegel](filosofia/filosofos/hegel/resumen_hegel.pdf) | *Fenomenología del espíritu*, *Enciclopedia* (Lógica y Espíritu) y *Filosofía del derecho* (en parte) · introducción a la *Filosofía de la historia* · Marx · Redding · Maybee | 24 |
 | [Schopenhauer](filosofia/filosofos/schopenhauer/resumen_schopenhauer.pdf) | *El mundo como voluntad y representación* (vol. 1) · *El fundamento de la moral* · *La cuádruple raíz del principio de razón suficiente* · Wicks · Shapshay | 22 |
 | [Kierkegaard](filosofia/filosofos/kierkegaard/resumen_kierkegaard.pdf) | *Temor y temblor*, *Ejercitación del cristianismo*, *El instante* y otros textos (selección de Hollander) · Lippitt–Evans | 20 |
