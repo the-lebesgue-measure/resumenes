@@ -153,6 +153,11 @@ Un tomo breve por autor, con su vida, su sistema, sus argumentos y las objecione
 | Filósofo | Obras y fuentes | Págs. |
 |---|---|--:|
 | [Hegel](filosofia/filosofos/hegel/resumen_hegel.pdf) | *Fenomenología del espíritu*, *Enciclopedia* (Lógica y Espíritu) y *Filosofía del derecho* (en parte) · introducción a la *Filosofía de la historia* · Marx · Redding · Maybee | 24 |
+| [Russell](filosofia/filosofos/russell/resumen_russell.pdf) | *Los problemas de la filosofía* · «Sobre el denotar» · *Misticismo y lógica* · Irvine · Klement · Ludlow · Pigden · Deutsch–Marshall | 27 |
+| [Wittgenstein](filosofia/filosofos/wittgenstein/resumen_wittgenstein.pdf) | *Tractatus* · *Investigaciones filosóficas* · *Sobre la certeza* · *Cuaderno azul* · Russell · Biletzki–Matar · Proops · Candlish–Wrisley · Miller–Sultanescu | 29 |
+| [Heidegger](filosofia/filosofos/heidegger/resumen_heidegger.pdf) | *Los problemas fundamentales de la fenomenología* (introducción) · *Ser y tiempo* (a través de Wrathall) · Aho | 24 |
+| [Sartre](filosofia/filosofos/sartre/resumen_sartre.pdf) | «El existencialismo es un humanismo» · *Cuestiones de método* · *Crítica de la razón dialéctica* (extractos) · *El ser y la nada* (a través de Reynolds–Renaudie) · Aho | 25 |
+| [Beauvoir](filosofia/filosofos/beauvoir/resumen_beauvoir.pdf) | *Para una moral de la ambigüedad* · *El segundo sexo* (en parte) · Bergoffen–Burke · Aho | 29 |
 
 En filosofía no hay demostraciones: cada tesis se presenta con sus argumentos, de las premisas a la conclusión, y con
 las objeciones y respuestas que da la obra.
