@@ -146,6 +146,14 @@ libros apoyan cada resultado.
 | [Filosofía de la mente y conciencia](filosofia/filosofia_mente/resumen_filosofia_mente.pdf) | Descartes y Hobbes · James · Lau · Block · Chalmers · Papineau · Frankish · Dennett · Goff · Salazar (ed.) | 50 | Completo |
 | [Teoría del conocimiento](filosofia/teoria_conocimiento/resumen_teoria_conocimiento.pdf) | Descartes · Hume · Kant · Russell · Wittgenstein · Poincaré · Gettier (casi todos en parte) · Platón, Popper, Kuhn y Quine (a través de otros autores) | 74 | Completo |
 
+#### Filósofos
+
+Un tomo breve por autor, con su vida, su sistema, sus argumentos y las objeciones y respuestas.
+
+| Filósofo | Obras y fuentes | Págs. |
+|---|---|--:|
+| [Hegel](filosofia/filosofos/hegel/resumen_hegel.pdf) | *Fenomenología del espíritu*, *Enciclopedia* (Lógica y Espíritu) y *Filosofía del derecho* (en parte) · introducción a la *Filosofía de la historia* · Marx · Redding · Maybee | 24 |
+
 En filosofía no hay demostraciones: cada tesis se presenta con sus argumentos, de las premisas a la conclusión, y con
 las objeciones y respuestas que da la obra.
 
