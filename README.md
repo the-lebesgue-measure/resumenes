@@ -152,6 +152,11 @@ Un tomo breve por autor, con su vida, su sistema, sus argumentos y las objecione
 
 | Filósofo | Obras y fuentes | Págs. |
 |---|---|--:|
+| [Confucio](filosofia/filosofos/confucio/resumen_confucio.pdf) | *Analectas* (completas) · Csikszentmihalyi · Fraser | 29 |
+| [Laozi](filosofia/filosofos/laozi/resumen_laozi.pdf) | *Daodejing* (completo) · Chan | 27 |
+| [Sócrates](filosofia/filosofos/socrates/resumen_socrates.pdf) | Platón, *Eutifrón*, *Apología* y *Critón* · selección de otros diálogos · Jenofonte · Aristófanes · Aristóteles · Nails | 27 |
+| [Platón](filosofia/filosofos/platon/resumen_platon.pdf) | *República*, *Fedón*, *Menón*, *Banquete*, *Fedro*, *Parménides*, *Sofista*, *Político*, *Timeo* y *Filebo* (pasajes principales) · Aristóteles · Kraut · Silverman · Brown · Rickless | 33 |
+| [Aristóteles](filosofia/filosofos/aristoteles/resumen_aristoteles.pdf) | *Metafísica*, *Física*, *Acerca del alma*, *Política*, *Poética* y tratados de lógica (pasajes principales) · Shields · Falcon · Smith · Cohen–Reeve · Miller | 37 |
 | [Epicuro](filosofia/filosofos/epicuro/resumen_epicuro.pdf) | *Carta a Heródoto*, *Carta a Meneceo*, *Carta a Pítocles* (selección), *Máximas capitales* y *Sentencias vaticanas* · Lucrecio (selección) · Cicerón (selección) · Konstan · Luper | 27 |
 | [Marco Aurelio](filosofia/filosofos/marco_aurelio/resumen_marco_aurelio.pdf) | *Meditaciones* (selección amplia) · Kamtekar · Durand–Shogry–Baltzly | 22 |
 | [Agustín](filosofia/filosofos/agustin/resumen_agustin.pdf) | *El libre albedrío* · *Confesiones*, *La ciudad de Dios*, *La Trinidad*, *Enquiridión* y *La naturaleza del bien* (selección) · Tornau | 26 |
