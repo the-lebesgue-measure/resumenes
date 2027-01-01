@@ -153,6 +153,10 @@ Un tomo breve por autor, con su vida, su sistema, sus argumentos y las objecione
 | Filósofo | Obras y fuentes | Págs. |
 |---|---|--:|
 | [Hegel](filosofia/filosofos/hegel/resumen_hegel.pdf) | *Fenomenología del espíritu*, *Enciclopedia* (Lógica y Espíritu) y *Filosofía del derecho* (en parte) · introducción a la *Filosofía de la historia* · Marx · Redding · Maybee | 24 |
+| [Schopenhauer](filosofia/filosofos/schopenhauer/resumen_schopenhauer.pdf) | *El mundo como voluntad y representación* (vol. 1) · *El fundamento de la moral* · *La cuádruple raíz del principio de razón suficiente* · Wicks · Shapshay | 22 |
+| [Kierkegaard](filosofia/filosofos/kierkegaard/resumen_kierkegaard.pdf) | *Temor y temblor*, *Ejercitación del cristianismo*, *El instante* y otros textos (selección de Hollander) · Lippitt–Evans | 20 |
+| [Marx](filosofia/filosofos/marx/resumen_marx.pdf) | *Manuscritos de 1844* · *El capital* (libros I y III, selección) · *Manifiesto comunista* (con Engels) · otros textos · Croce · Wolff–Leopold | 23 |
+| [Nietzsche](filosofia/filosofos/nietzsche/resumen_nietzsche.pdf) | *La genealogía de la moral* · *La gaya ciencia* · *Así habló Zaratustra* · *Más allá del bien y del mal* · *El crepúsculo de los ídolos* · otros textos · Anderson · Leiter · Wicks | 20 |
 | [Russell](filosofia/filosofos/russell/resumen_russell.pdf) | *Los problemas de la filosofía* · «Sobre el denotar» · *Misticismo y lógica* · Irvine · Klement · Ludlow · Pigden · Deutsch–Marshall | 27 |
 | [Wittgenstein](filosofia/filosofos/wittgenstein/resumen_wittgenstein.pdf) | *Tractatus* · *Investigaciones filosóficas* · *Sobre la certeza* · *Cuaderno azul* · Russell · Biletzki–Matar · Proops · Candlish–Wrisley · Miller–Sultanescu | 29 |
 | [Heidegger](filosofia/filosofos/heidegger/resumen_heidegger.pdf) | *Los problemas fundamentales de la fenomenología* (introducción) · *Ser y tiempo* (a través de Wrathall) · Aho | 24 |
