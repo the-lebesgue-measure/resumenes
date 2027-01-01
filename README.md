@@ -146,6 +146,43 @@ libros apoyan cada resultado.
 | [Filosofía de la mente y conciencia](filosofia/filosofia_mente/resumen_filosofia_mente.pdf) | Descartes y Hobbes · James · Lau · Block · Chalmers · Papineau · Frankish · Dennett · Goff · Salazar (ed.) | 50 | Completo |
 | [Teoría del conocimiento](filosofia/teoria_conocimiento/resumen_teoria_conocimiento.pdf) | Descartes · Hume · Kant · Russell · Wittgenstein · Poincaré · Gettier (casi todos en parte) · Platón, Popper, Kuhn y Quine (a través de otros autores) | 74 | Completo |
 
+#### Filósofos
+
+Un tomo breve por autor, con su vida, su sistema, sus argumentos y las objeciones y respuestas.
+
+| Filósofo | Obras y fuentes | Págs. |
+|---|---|--:|
+| [Confucio](filosofia/filosofos/confucio/resumen_confucio.pdf) | *Analectas* (completas) · Csikszentmihalyi · Fraser | 29 |
+| [Laozi](filosofia/filosofos/laozi/resumen_laozi.pdf) | *Daodejing* (completo) · Chan | 27 |
+| [Sócrates](filosofia/filosofos/socrates/resumen_socrates.pdf) | Platón, *Eutifrón*, *Apología* y *Critón* · selección de otros diálogos · Jenofonte · Aristófanes · Aristóteles · Nails | 27 |
+| [Platón](filosofia/filosofos/platon/resumen_platon.pdf) | *República*, *Fedón*, *Menón*, *Banquete*, *Fedro*, *Parménides*, *Sofista*, *Político*, *Timeo* y *Filebo* (pasajes principales) · Aristóteles · Kraut · Silverman · Brown · Rickless | 33 |
+| [Aristóteles](filosofia/filosofos/aristoteles/resumen_aristoteles.pdf) | *Metafísica*, *Física*, *Acerca del alma*, *Política*, *Poética* y tratados de lógica (pasajes principales) · Shields · Falcon · Smith · Cohen–Reeve · Miller | 37 |
+| [Epicuro](filosofia/filosofos/epicuro/resumen_epicuro.pdf) | *Carta a Heródoto*, *Carta a Meneceo*, *Carta a Pítocles* (selección), *Máximas capitales* y *Sentencias vaticanas* · Lucrecio (selección) · Cicerón (selección) · Konstan · Luper | 27 |
+| [Marco Aurelio](filosofia/filosofos/marco_aurelio/resumen_marco_aurelio.pdf) | *Meditaciones* (selección amplia) · Kamtekar · Durand–Shogry–Baltzly | 22 |
+| [Agustín](filosofia/filosofos/agustin/resumen_agustin.pdf) | *El libre albedrío* · *Confesiones*, *La ciudad de Dios*, *La Trinidad*, *Enquiridión* y *La naturaleza del bien* (selección) · Tornau | 26 |
+| [Avicena](filosofia/filosofos/avicena/resumen_avicena.pdf) | *Autobiografía*, *El trono*, *La predestinación* y *La salvación* (en parte) · *Compendio sobre el alma* (en parte) · al-Ghazali, *La incoherencia de los filósofos* (en parte) · Lizzini · Gutas · McGinnis · otros | 25 |
+| [Tomás de Aquino](filosofia/filosofos/tomas_aquino/resumen_tomas_aquino.pdf) | *Suma de teología*, *Suma contra los gentiles* (libro I) y *La unidad del intelecto* (selección) · *El ente y la esencia* (un pasaje) · *Sobre la eternidad del mundo* · Pasnau · Finnis | 31 |
+| [Maquiavelo](filosofia/filosofos/maquiavelo/resumen_maquiavelo.pdf) | *El príncipe* y *Discursos sobre la primera década de Tito Livio* (selección de capítulos) · Nederman | 32 |
+| [Hobbes](filosofia/filosofos/hobbes/resumen_hobbes.pdf) | *Leviatán* (selección de capítulos) · objeciones a las *Meditaciones* de Descartes · Duncan · Lloyd–Sreedhar | 32 |
+| [Descartes](filosofia/filosofos/descartes/resumen_descartes.pdf) | *Meditaciones metafísicas*, con las objeciones de Hobbes · *Discurso del método* · *Principios de la filosofía* (selección) · Hatfield · Newman · Shapiro · Kambouchner–Rouquayrol | 32 |
+| [Spinoza](filosofia/filosofos/spinoza/resumen_spinoza.pdf) | *Ética* · *Tratado teológico-político* (selección de capítulos) · Nadler · Shein | 42 |
+| [Locke](filosofia/filosofos/locke/resumen_locke.pdf) | *Ensayo sobre el entendimiento humano*, *Segundo tratado sobre el gobierno civil* y *Carta sobre la tolerancia* (selección) · Berkeley · Dewey · Hume · Uzgalis · Tuckness · otros | 38 |
+| [Leibniz](filosofia/filosofos/leibniz/resumen_leibniz.pdf) | *Monadología* · *Discurso de metafísica* · *Teodicea* (selección) · Look · Feeney | 42 |
+| [Hume](filosofia/filosofos/hume/resumen_hume.pdf) | *Tratado de la naturaleza humana*, las dos *Investigaciones*, *Diálogos sobre la religión natural* y *Ensayos* (selección) · Qu–Radcliffe · Cohon · Russell–Kraal · otros | 31 |
+| [Rousseau](filosofia/filosofos/rousseau/resumen_rousseau.pdf) | *Discurso sobre las ciencias y las artes*, *Discurso sobre el origen de la desigualdad*, *Del contrato social* y *Emilio* (selección) · Wollstonecraft · Constant · Bertram | 32 |
+| [Kant](filosofia/filosofos/kant/resumen_kant.pdf) | *Crítica de la razón pura*, *Crítica de la razón práctica*, *Crítica del juicio*, *Fundamentación de la metafísica de las costumbres* y *La paz perpetua* (selección) · Schopenhauer · Rohlf · Johnson–Cureton · otros | 33 |
+| [Hegel](filosofia/filosofos/hegel/resumen_hegel.pdf) | *Fenomenología del espíritu*, *Enciclopedia* (Lógica y Espíritu) y *Filosofía del derecho* (en parte) · introducción a la *Filosofía de la historia* · Marx · Redding · Maybee | 24 |
+| [Schopenhauer](filosofia/filosofos/schopenhauer/resumen_schopenhauer.pdf) | *El mundo como voluntad y representación* (vol. 1) · *El fundamento de la moral* · *La cuádruple raíz del principio de razón suficiente* · Wicks · Shapshay | 22 |
+| [Mill](filosofia/filosofos/mill/resumen_mill.pdf) | *Sistema de lógica*, *Sobre la libertad*, *El utilitarismo*, *El sometimiento de las mujeres*, *El gobierno representativo* y *Autobiografía* (selección) · Macleod · Brink | 33 |
+| [Kierkegaard](filosofia/filosofos/kierkegaard/resumen_kierkegaard.pdf) | *Temor y temblor*, *Ejercitación del cristianismo*, *El instante* y otros textos (selección de Hollander) · Lippitt–Evans | 20 |
+| [Marx](filosofia/filosofos/marx/resumen_marx.pdf) | *Manuscritos de 1844* · *El capital* (libros I y III, selección) · *Manifiesto comunista* (con Engels) · otros textos · Croce · Wolff–Leopold | 23 |
+| [Nietzsche](filosofia/filosofos/nietzsche/resumen_nietzsche.pdf) | *La genealogía de la moral* · *La gaya ciencia* · *Así habló Zaratustra* · *Más allá del bien y del mal* · *El crepúsculo de los ídolos* · otros textos · Anderson · Leiter · Wicks | 20 |
+| [Russell](filosofia/filosofos/russell/resumen_russell.pdf) | *Los problemas de la filosofía* · «Sobre el denotar» · *Misticismo y lógica* · Irvine · Klement · Ludlow · Pigden · Deutsch–Marshall | 27 |
+| [Wittgenstein](filosofia/filosofos/wittgenstein/resumen_wittgenstein.pdf) | *Tractatus* · *Investigaciones filosóficas* · *Sobre la certeza* · *Cuaderno azul* · Russell · Biletzki–Matar · Proops · Candlish–Wrisley · Miller–Sultanescu | 29 |
+| [Heidegger](filosofia/filosofos/heidegger/resumen_heidegger.pdf) | *Los problemas fundamentales de la fenomenología* (introducción) · *Ser y tiempo* (a través de Wrathall) · Aho | 24 |
+| [Sartre](filosofia/filosofos/sartre/resumen_sartre.pdf) | «El existencialismo es un humanismo» · *Cuestiones de método* · *Crítica de la razón dialéctica* (extractos) · *El ser y la nada* (a través de Reynolds–Renaudie) · Aho | 25 |
+| [Beauvoir](filosofia/filosofos/beauvoir/resumen_beauvoir.pdf) | *Para una moral de la ambigüedad* · *El segundo sexo* (en parte) · Bergoffen–Burke · Aho | 29 |
+
 En filosofía no hay demostraciones: cada tesis se presenta con sus argumentos, de las premisas a la conclusión, y con
 las objeciones y respuestas que da la obra.
 
